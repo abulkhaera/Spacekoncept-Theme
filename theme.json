@@ -1,0 +1,124 @@
+{
+  "$schema": "https://schemas.wp.org/wp/6.6/theme.json",
+  "version": 3,
+  "customTemplates": [
+    { "name": "page-spacekoncept", "title": "Spacekoncept editorial page", "postTypes": ["page"] },
+    { "name": "page-policy", "title": "Spacekoncept policy document", "postTypes": ["page"] }
+  ],
+  "settings": {
+    "appearanceTools": true,
+    "layout": {
+      "contentSize": "880px",
+      "wideSize": "1380px"
+    },
+    "color": {
+      "defaultPalette": false,
+      "defaultGradients": false,
+      "palette": [
+        { "slug": "canvas", "color": "#F7F5EF", "name": "Canvas" },
+        { "slug": "surface", "color": "#ffffff", "name": "Surface" },
+        { "slug": "ink", "color": "#1E1F1B", "name": "Ink" },
+        { "slug": "muted", "color": "#6F6B65", "name": "Muted" },
+        { "slug": "muted-strong", "color": "#6D6962", "name": "Muted on soft" },
+        { "slug": "line", "color": "#E5E1D9", "name": "Line" },
+        { "slug": "accent", "color": "#E86A1C", "name": "Orange" },
+        { "slug": "orange-dark", "color": "#C95613", "name": "Orange dark" },
+        { "slug": "orange-ink", "color": "#A8440E", "name": "Orange text" },
+        { "slug": "orange-soft", "color": "#FCEBDD", "name": "Orange soft" },
+        { "slug": "dark-surface", "color": "#191A17", "name": "Dark surface" },
+        { "slug": "inverse", "color": "#FFFFFF", "name": "Inverse" }
+      ]
+    },
+    "spacing": {
+      "units": [
+        "px",
+        "rem",
+        "%",
+        "vw"
+      ],
+      "spacingSizes": [
+        {
+          "slug": "20",
+          "size": "0.5rem",
+          "name": "2XS"
+        },
+        {
+          "slug": "30",
+          "size": "0.75rem",
+          "name": "XS"
+        },
+        {
+          "slug": "40",
+          "size": "1rem",
+          "name": "S"
+        },
+        {
+          "slug": "50",
+          "size": "1.5rem",
+          "name": "M"
+        },
+        {
+          "slug": "60",
+          "size": "2rem",
+          "name": "L"
+        },
+        { "slug": "70", "size": "3rem", "name": "XL" },
+        { "slug": "80", "size": "4.5rem", "name": "2XL" },
+        { "slug": "90", "size": "6rem", "name": "3XL" }
+      ]
+    },
+    "typography": {
+      "fluid": true,
+      "fontFamilies": [
+        {
+          "fontFamily": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Arial, sans-serif",
+          "slug": "system",
+          "name": "System"
+        }
+      ],
+      "fontSizes": [
+        { "slug": "small", "size": "0.875rem", "name": "Small / Meta" },
+        { "slug": "body", "size": "1.0625rem", "name": "Body" },
+        { "slug": "lead", "size": "clamp(1.125rem, 1.5vw, 1.375rem)", "name": "Lead" },
+        { "slug": "heading-4", "size": "clamp(1.375rem, 2vw, 1.75rem)", "name": "Heading 4" },
+        { "slug": "heading-3", "size": "clamp(1.875rem, 2.6vw, 2.5rem)", "name": "Heading 3" },
+        { "slug": "heading-2", "size": "clamp(2.375rem, 3.7vw, 3.375rem)", "name": "Heading 2" },
+        { "slug": "display", "size": "clamp(3.25rem, 4.8vw, 5.25rem)", "name": "Display" }
+      ]
+    },
+    "custom": {
+      "radius": { "small": "3px", "medium": "6px" }
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "var:preset|color|canvas",
+      "text": "var:preset|color|ink"
+    },
+    "spacing": {
+      "blockGap": "var:preset|spacing|50"
+    },
+    "typography": {
+      "fontFamily": "var:preset|font-family|system",
+      "fontSize": "var:preset|font-size|body",
+      "lineHeight": "1.55"
+    },
+    "elements": {
+      "link": {
+        "color": { "text": "var:preset|color|ink" },
+        ":hover": { "color": { "text": "var:preset|color|orange-ink" } }
+      },
+      "button": {
+        "color": {
+          "background": "var:preset|color|accent",
+          "text": "var:preset|color|ink"
+        },
+        "border": { "radius": "var:custom|radius|small" },
+        "spacing": {
+          "padding": { "top": "0.85rem", "bottom": "0.85rem", "left": "1.4rem", "right": "1.4rem" }
+        },
+        "typography": { "fontSize": "var:preset|font-size|small", "fontWeight": "600" }
+      }
+    }
+  }
+}

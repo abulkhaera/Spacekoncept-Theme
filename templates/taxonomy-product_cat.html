@@ -1,0 +1,41 @@
+<!-- wp:template-part {"slug":"header","theme":"spacekoncept"} /-->
+
+<!-- wp:group {"tagName":"main","align":"full","className":"sk-catalog sk-catalog-shop sk-catalog-category sk-category-redesign-02","layout":{"type":"default"}} -->
+<main class="wp-block-group alignfull sk-catalog sk-catalog-shop sk-catalog-category sk-category-redesign-02">
+	<!-- wp:group {"className":"sk-category-editorial-band","layout":{"type":"default"}} -->
+	<div class="wp-block-group sk-category-editorial-band">
+		<!-- wp:group {"className":"sk-catalog-rail sk-category-editorial-rail","layout":{"type":"default"}} -->
+		<div class="wp-block-group sk-catalog-rail sk-category-editorial-rail">
+			<!-- wp:woocommerce/breadcrumbs /-->
+			<!-- wp:group {"tagName":"header","className":"sk-catalog-intro sk-category-editorial-copy","layout":{"type":"default"}} -->
+			<header class="wp-block-group sk-catalog-intro sk-category-editorial-copy">
+				<!-- wp:shortcode -->[spacekoncept_category_redesign_eyebrow]<!-- /wp:shortcode -->
+				<!-- wp:query-title {"type":"archive","showPrefix":false,"level":1} /-->
+				<!-- wp:shortcode -->[spacekoncept_category_description_preview]<!-- /wp:shortcode -->
+				<!-- wp:shortcode -->[spacekoncept_category_redesign_benefits]<!-- /wp:shortcode -->
+			</header>
+			<!-- /wp:group -->
+		</div>
+		<!-- /wp:group -->
+		<!-- wp:group {"className":"sk-category-editorial-visual","layout":{"type":"default"}} -->
+		<div class="wp-block-group sk-category-editorial-visual">
+			<!-- wp:shortcode -->[spacekoncept_category_visual role="hero"]<!-- /wp:shortcode -->
+		</div>
+		<!-- /wp:group -->
+	</div>
+	<!-- /wp:group -->
+	<!-- wp:group {"className":"sk-catalog-rail sk-catalog-content sk-category-editorial-content","layout":{"type":"default"}} -->
+	<div class="wp-block-group sk-catalog-rail sk-catalog-content sk-category-editorial-content">
+		<!-- wp:shortcode -->[spacekoncept_category_discovery_cards]<!-- /wp:shortcode -->
+		<!-- wp:group {"anchor":"sk-category-products","className":"sk-category-redesign-02__catalog","layout":{"type":"default"}} -->
+		<div id="sk-category-products" class="wp-block-group sk-category-redesign-02__catalog">
+			<!-- wp:template-part {"slug":"catalog-controls","theme":"spacekoncept"} /-->
+			<!-- wp:template-part {"slug":"catalog-grid","theme":"spacekoncept"} /-->
+		</div>
+		<!-- /wp:group -->
+	</div>
+	<!-- /wp:group -->
+</main>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer","theme":"spacekoncept"} /-->

@@ -1,0 +1,42 @@
+/* COM buyer-only trade pages; shared header and accepted page styles untouched. */
+.sk-trade-access {
+  --sk-trade-ink: #1B1D1C;
+  --sk-trade-graphite: #303330;
+  --sk-trade-slate: #555A57;
+  --sk-trade-soft: #E8E9E6;
+  --sk-trade-canvas: #F5F5F2;
+  box-sizing: border-box;
+  width: min(100% - 2rem, 52rem);
+  margin: clamp(2rem, 5vw, 4rem) auto;
+  padding: clamp(1.25rem, 3vw, 2.5rem);
+  border: 1px solid var(--sk-trade-soft);
+  border-top: 3px solid var(--sk-trade-slate);
+  background: var(--sk-trade-canvas);
+  color: var(--sk-trade-ink);
+  overflow-wrap: anywhere;
+}
+.sk-trade-access * { box-sizing: border-box; }
+.sk-trade-access :is(h1, h2, label) { color: var(--sk-trade-ink); }
+.sk-trade-access p { color: var(--sk-trade-slate); line-height: 1.65; }
+.sk-trade-access a { color: var(--sk-trade-graphite); text-underline-offset: .2em; }
+.sk-trade-access form { display: grid; gap: 1.25rem; }
+.sk-trade-access label { display: block; line-height: 1.5; }
+.sk-trade-access :is(input:not([type=checkbox]):not([type=hidden]), select) {
+  display: block; width: 100%; min-width: 0; min-height: 2.75rem;
+  margin-top: .35rem; padding: .65rem .75rem;
+  border: 1px solid var(--sk-trade-slate); border-radius: 3px;
+  background: #FFFFFF; color: var(--sk-trade-ink); font: inherit;
+}
+.sk-trade-access input[type=checkbox] { accent-color: var(--sk-trade-ink); }
+.sk-trade-access :is(button, .sk-trade-button) {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 2.75rem; max-width: 100%; padding: .7rem 1rem;
+  margin: .25rem .5rem .25rem 0; border: 1px solid var(--sk-trade-ink);
+  border-radius: 3px; background: var(--sk-trade-ink); color: var(--sk-trade-canvas);
+  font: inherit; text-decoration: none; white-space: normal; cursor: pointer;
+}
+.sk-trade-access :is(button, .sk-trade-button):is(:hover, :active) { background: var(--sk-trade-graphite); color: var(--sk-trade-canvas); }
+.sk-trade-access .sk-trade-button--secondary { background: transparent; color: var(--sk-trade-ink); }
+.sk-trade-access :is(a, button, input, select):focus-visible { outline: 3px solid var(--sk-trade-slate); outline-offset: 3px; }
+.sk-trade-access .sk-trade-honeypot { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+@media (max-width: 350px) { .sk-trade-access .sk-trade-button { width: 100%; margin-right: 0; } }

@@ -1,0 +1,31 @@
+<!-- wp:template-part {"slug":"header","tagName":"header"} /-->
+
+<!-- wp:group {"tagName":"main","align":"full","className":"sk-editorial-shell sk-blog-archive","layout":{"type":"default"}} -->
+<main class="wp-block-group alignfull sk-editorial-shell sk-blog-archive">
+<!-- wp:group {"className":"sk-editorial-header","layout":{"type":"constrained"}} -->
+<div class="wp-block-group sk-editorial-header">
+<!-- wp:paragraph {"className":"sk-eyebrow"} --><p class="sk-eyebrow">Journal</p><!-- /wp:paragraph -->
+<!-- wp:query-title {"type":"archive"} /-->
+<!-- wp:paragraph --><p>Explore more from the Spacekoncept journal.</p><!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+<!-- wp:query {"query":{"perPage":9,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","inherit":true},"displayLayout":{"type":"flex","columns":3}} -->
+<!-- wp:post-template -->
+<!-- wp:group {"tagName":"article","className":"sk-editorial-card","layout":{"type":"default"}} -->
+<!-- wp:post-featured-image {"isLink":true,"sizeSlug":"medium"} /-->
+<!-- wp:post-terms {"term":"category"} /-->
+<!-- wp:post-title {"isLink":true,"level":2} /-->
+<!-- wp:post-date /-->
+<!-- wp:post-excerpt {"moreText":"Read more"} /-->
+<!-- /wp:group -->
+<!-- /wp:post-template -->
+<!-- wp:query-pagination {"layout":{"type":"flex","justifyContent":"center"}} -->
+<!-- wp:query-pagination-previous /-->
+<!-- wp:query-pagination-numbers /-->
+<!-- wp:query-pagination-next /-->
+<!-- /wp:query-pagination -->
+<!-- /wp:query -->
+</main>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer","tagName":"footer"} /-->

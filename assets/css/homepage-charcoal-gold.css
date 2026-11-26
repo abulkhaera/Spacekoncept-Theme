@@ -1,0 +1,863 @@
+/**
+ * SKCOM-HOME-03 | Spacekoncept COM staging monochrome homepage presentation
+ * Approval: preserve homepage structure, copy, imagery, WordPress blocks, and commerce.
+ * Apply ONLY to the front page. Do not substitute the earlier concept prototype.
+ * Load after the site's existing theme stylesheet. Confirm current DOM selectors
+ * against staging before release; unrecognised selector variants are harmless.
+ * Palette: charcoal #1B1D1C; graphite #303330; slate #555A57;
+ * soft grey #E8E9E6; warm off-white #F5F5F2; white #FFFFFF.
+ */
+
+body.home.page-id-2387 {
+  --skcg-charcoal: #1b1d1c;
+  --skcg-graphite: #303330;
+  --skcg-neutral-accent: #e8e9e6;
+  --skcg-neutral-hover: #ffffff;
+  --skcg-neutral-on-light: #555a57;
+  --skcg-off-white: #f5f5f2;
+  --skcg-white: #FFFFFF;
+  --skcg-soft-grey: #e8e9e6;
+  --skcg-ink: #1b1d1c;
+  --skcg-slate: #555a57;
+  --skcg-muted: var(--skcg-slate);
+  --skcg-border: rgba(85, 90, 87, 0.35);
+  --sk-canvas: var(--skcg-off-white);
+  --sk-surface: var(--skcg-white);
+  --sk-ink: var(--skcg-charcoal);
+  --sk-muted: var(--skcg-slate);
+  --sk-muted-strong: var(--skcg-slate);
+  --sk-line: var(--skcg-border);
+  --sk-orange: var(--skcg-charcoal);
+  --sk-orange-dark: var(--skcg-graphite);
+  --sk-orange-ink: var(--skcg-charcoal);
+  --sk-orange-soft: var(--skcg-soft-grey);
+  --sk-dark: var(--skcg-charcoal);
+  --sk-inverse: var(--skcg-white);
+  --skcg-gutter: clamp(1rem, 4vw, 4.5rem);
+  --skcg-content-width: 1480px;
+  background-color: var(--skcg-off-white);
+  color: var(--skcg-ink);
+}
+
+/* Scope strictly to the existing homepage root. Do not change page HTML. */
+body.home.page-id-2387 .sk-home,
+body.home.page-id-2387 .sk-home *,
+body.home.page-id-2387 .sk-home *::before,
+body.home.page-id-2387 .sk-home *::after {
+  box-sizing: border-box;
+}
+
+body.home.page-id-2387 .sk-home {
+  inline-size: 100%;
+  max-inline-size: 100%;
+  min-inline-size: 0;
+}
+
+body.home.page-id-2387 .sk-home .alignwide {
+  inline-size: min(calc(100% - (var(--skcg-gutter) * 2)), var(--skcg-content-width));
+  max-inline-size: var(--skcg-content-width);
+  margin-inline: auto;
+}
+
+body.home.page-id-2387 .sk-home :is(.sk-brand-story, .sk-brand-story-copy, .sk-category-grid,
+  .sk-category-card, .sk-trust-grid, .sk-trust-item, .sk-new-arrivals,
+  .sk-showroom-inner, .sk-showroom-copy, .sk-showroom-address,
+  .sk-product-collection) {
+  min-inline-size: 0;
+}
+
+body.home.page-id-2387 .sk-home img,
+body.home.page-id-2387 .sk-home video,
+body.home.page-id-2387 .sk-home iframe {
+  max-inline-size: 100%;
+}
+
+body.home.page-id-2387 .sk-home :is(h1, h2, h3, p, a, .wp-block-heading) {
+  overflow-wrap: break-word;
+}
+
+body.home.page-id-2387 .sk-home :is(.sk-section, .sk-trust, .sk-brand-story,
+  .sk-showroom-inner) {
+  padding-block: clamp(3.25rem, 5.4vw, 6.5rem);
+}
+
+body.home.page-id-2387 .sk-home :is(.sk-brand-story, .sk-categories, .sk-new-arrivals,
+  .sk-showroom) h2 {
+  font-size: clamp(1.85rem, 3.25vw, 3.35rem);
+  line-height: 1.14;
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+
+body.home.page-id-2387 .sk-home .sk-eyebrow {
+  color: var(--skcg-neutral-on-light);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+/* Homepage-only header/footer colours. Match the current block-theme markup. */
+body.home.page-id-2387 .sk-announcement {
+  background-color: var(--skcg-graphite);
+  color: var(--skcg-neutral-accent);
+  border-color: rgba(232, 233, 230, 0.22);
+}
+
+body.home.page-id-2387 :is(.sk-site-header, .site-header, .sk-header) {
+  background-color: var(--skcg-charcoal);
+  color: var(--skcg-off-white);
+  border-color: rgba(232, 233, 230, 0.22);
+}
+
+body.home.page-id-2387 .sk-site-header .wp-block-site-logo img {
+  filter: brightness(0) invert(1);
+}
+
+body.home.page-id-2387 .sk-site-header .sk-primary-navigation .wp-block-navigation-item__content,
+body.home.page-id-2387 .sk-site-header .sk-primary-navigation .wp-block-navigation-submenu__toggle,
+body.home.page-id-2387 .sk-site-header .sk-header-search__trigger,
+body.home.page-id-2387 .sk-site-header .sk-header-tools .wc-block-customer-account,
+body.home.page-id-2387 .sk-site-header .sk-header-tools .wc-block-mini-cart__button {
+  color: var(--skcg-off-white);
+}
+
+body.home.page-id-2387 .sk-site-header .sk-primary-navigation .wp-block-navigation__submenu-container {
+  background-color: var(--skcg-graphite) !important;
+  border-color: rgba(232, 233, 230, 0.35) !important;
+}
+
+body.home.page-id-2387 .sk-site-header .sk-primary-navigation .wp-block-navigation__submenu-container .wp-block-navigation-item__content {
+  color: var(--skcg-off-white);
+}
+
+body.home.page-id-2387 .sk-site-header .sk-primary-navigation .wp-block-navigation-item__content:hover,
+body.home.page-id-2387 .sk-site-header .sk-primary-navigation .wp-block-navigation-item__content:focus-visible,
+body.home.page-id-2387 .sk-site-header .sk-primary-navigation .wp-block-navigation-submenu__toggle:hover,
+body.home.page-id-2387 .sk-site-header .sk-primary-navigation .wp-block-navigation-submenu__toggle:focus-visible,
+body.home.page-id-2387 .sk-site-header .sk-header-search__trigger:hover,
+body.home.page-id-2387 .sk-site-header .sk-header-search__trigger:focus-visible,
+body.home.page-id-2387 .sk-site-header .sk-header-tools .wc-block-mini-cart__button:hover {
+  color: var(--skcg-neutral-accent);
+  border-bottom-color: var(--skcg-neutral-accent);
+}
+
+body.home.page-id-2387 .sk-site-header .sk-header-showroom-cta .wp-block-button__link {
+  background-color: #c5a56a;
+  border-color: #c5a56a;
+  color: var(--skcg-charcoal);
+}
+
+body.home.page-id-2387 .sk-site-header .sk-header-showroom-cta .wp-block-button__link:is(:hover, :focus-visible) {
+  background-color: #dec492;
+  border-color: #dec492;
+  color: var(--skcg-charcoal);
+}
+
+body.home.page-id-2387 .sk-site-header .wp-block-navigation__responsive-container.is-menu-open {
+  background-color: var(--skcg-charcoal);
+  color: var(--skcg-off-white);
+}
+
+body.home.page-id-2387 .sk-site-header :is(a, button, summary):focus-visible {
+  outline: 3px solid var(--skcg-neutral-accent);
+  outline-offset: 3px;
+}
+
+body.home.page-id-2387 :is(.sk-site-footer, .site-footer, .sk-footer) {
+  background-color: var(--skcg-charcoal);
+  color: var(--skcg-off-white);
+}
+
+body.home.page-id-2387 :is(.sk-site-footer, .site-footer, .sk-footer) a { color: var(--skcg-off-white); }
+body.home.page-id-2387 :is(.sk-site-footer, .site-footer, .sk-footer) a:hover { color: var(--skcg-neutral-accent); }
+
+/* Keep the real slider's intrinsic content sizing; only constrain its inline axis. */
+body.home.page-id-2387 .sk-home .sk-hero-slider {
+  inline-size: 100%;
+  max-inline-size: 100%;
+  min-inline-size: 0;
+}
+
+body.home.page-id-2387 .sk-home .sk-hero-slide {
+  max-inline-size: 100%;
+  min-inline-size: 0;
+}
+
+body.home.page-id-2387 .sk-home :is(.sk-hero, .sk-hero-slider, .sk-hero-slideshow, .sk-home-hero)
+  :is(.sk-hero__content, .sk-hero-content, .sk-hero-copy, .sk-hero__copy) {
+  padding-inline: var(--skcg-gutter);
+}
+
+body.home.page-id-2387 .sk-home :is(.sk-hero, .sk-hero-slider, .sk-hero-slideshow, .sk-home-hero)
+  :is(.wp-block-button__link, .wp-element-button, .sk-hero-cta) {
+  background: var(--skcg-neutral-accent);
+  color: var(--skcg-charcoal);
+  border-color: var(--skcg-neutral-accent);
+}
+
+body.home.page-id-2387 .sk-home :is(.sk-hero, .sk-hero-slider, .sk-hero-slideshow, .sk-home-hero)
+  :is(.wp-block-button__link, .wp-element-button, .sk-hero-cta):hover {
+  background: var(--skcg-neutral-hover);
+  border-color: var(--skcg-neutral-hover);
+}
+
+/* 1. Original brand-story block (keeps same copy and image). */
+body.home.page-id-2387 .sk-home .sk-brand-story-band {
+  background: var(--skcg-charcoal);
+  color: var(--skcg-off-white);
+}
+
+body.home.page-id-2387 .sk-home .sk-brand-story {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(1.5rem, 5vw, 5rem);
+}
+
+body.home.page-id-2387 .sk-home .sk-brand-story h2 { color: var(--skcg-off-white); }
+body.home.page-id-2387 .sk-home .sk-brand-story-copy > p:not(.sk-eyebrow) { color: #e8e9e6; }
+body.home.page-id-2387 .sk-home .sk-brand-story .sk-eyebrow { color: var(--skcg-neutral-accent); }
+body.home.page-id-2387 .sk-home .sk-brand-story .sk-text-link a { color: var(--skcg-neutral-accent); }
+body.home.page-id-2387 .sk-home .sk-brand-story-image { margin: 0; }
+body.home.page-id-2387 .sk-home .sk-brand-story-image img {
+  display: block;
+  inline-size: 100%;
+  aspect-ratio: 1.18 / 1;
+  object-fit: cover;
+}
+
+/* 2. Existing category cards. Keep all categories, labels and destinations. */
+body.home.page-id-2387 .sk-home .sk-categories {
+  background: var(--skcg-off-white);
+  color: var(--skcg-ink);
+}
+
+body.home.page-id-2387 .sk-home .sk-section-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: clamp(1rem, 2.5vw, 2.25rem);
+}
+
+body.home.page-id-2387 .sk-home .sk-category-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: clamp(0.75rem, 1.45vw, 1.4rem);
+}
+
+body.home.page-id-2387 .sk-home .sk-category-card {
+  background: transparent;
+  border: 0;
+  overflow: hidden;
+}
+
+body.home.page-id-2387 .sk-home .sk-category-card figure { margin: 0; }
+body.home.page-id-2387 .sk-home .sk-category-card img {
+  display: block;
+  inline-size: 100%;
+  block-size: clamp(9rem, 15.5vw, 17rem);
+  object-fit: cover;
+}
+
+body.home.page-id-2387 .sk-home .sk-category-mattress img {
+  object-fit: contain;
+  background: var(--skcg-white);
+}
+
+body.home.page-id-2387 .sk-home .sk-category-card h3 {
+  font-size: clamp(0.88rem, 1.15vw, 1.16rem);
+  line-height: 1.4;
+  padding: clamp(0.85rem, 1.45vw, 1.4rem);
+  margin: 0;
+}
+
+body.home.page-id-2387 .sk-home .sk-category-card h3 a { color: var(--skcg-ink); }
+body.home.page-id-2387 .sk-home .sk-category-card h3 a:hover { color: var(--skcg-neutral-on-light); }
+
+/* 3. Existing trust/services area. Preserve delivery shortcode and policy links. */
+body.home.page-id-2387 .sk-home .sk-trust-band {
+  background: var(--skcg-graphite);
+  color: var(--skcg-off-white);
+}
+
+body.home.page-id-2387 .sk-home .sk-trust-band :is(h2, h3) { color: var(--skcg-off-white); }
+body.home.page-id-2387 .sk-home .sk-trust-band .sk-eyebrow,
+body.home.page-id-2387 .sk-home .sk-trust-index { color: var(--skcg-neutral-accent); }
+
+body.home.page-id-2387 .sk-home .sk-trust-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(0.8rem, 1.5vw, 1.5rem);
+}
+
+body.home.page-id-2387 .sk-home .sk-trust-item {
+  border: 1px solid rgba(232, 233, 230, 0.28);
+  padding: clamp(1.1rem, 2vw, 1.7rem);
+  background: rgba(255, 255, 255, 0.035);
+}
+
+body.home.page-id-2387 .sk-home .sk-trust-item > p:not(.sk-trust-index) {
+  color: #e8e9e6;
+}
+
+body.home.page-id-2387 .sk-home .sk-trust-item .wp-block-button__link {
+  background: transparent;
+  color: var(--skcg-neutral-accent);
+  border: 1px solid var(--skcg-neutral-accent);
+}
+
+body.home.page-id-2387 .sk-home .sk-trust-item .wp-block-button__link:hover {
+  background: var(--skcg-neutral-accent);
+  color: var(--skcg-charcoal);
+}
+
+/* 4. Existing WooCommerce new-arrivals carousel: only colours and fluid media. */
+body.home.page-id-2387 .sk-home .sk-arrivals-band,
+body.home.page-id-2387 .sk-home .sk-new-arrivals {
+  background: var(--skcg-white);
+  color: var(--skcg-ink);
+}
+
+body.home.page-id-2387 .sk-home .sk-product-collection,
+body.home.page-id-2387 .sk-home .sk-product-collection .wc-block-product {
+  max-inline-size: 100%;
+}
+
+body.home.page-id-2387 .sk-home .sk-new-arrivals .wc-block-components-product-image img {
+  max-inline-size: 100%;
+  object-fit: contain;
+}
+
+body.home.page-id-2387 .sk-home .sk-new-arrivals .wc-block-components-product-name,
+body.home.page-id-2387 .sk-home .sk-new-arrivals .wp-block-post-title a {
+  color: var(--skcg-ink);
+}
+
+body.home.page-id-2387 .sk-home .sk-new-arrivals .wp-block-post-title a:hover,
+body.home.page-id-2387 .sk-home .sk-new-arrivals .sk-view-all a:hover {
+  color: var(--skcg-neutral-on-light);
+}
+
+/* 5. Keep the existing showroom block and appointment destination. */
+body.home.page-id-2387 .sk-home .sk-showroom {
+  background: var(--skcg-charcoal);
+  color: var(--skcg-off-white);
+}
+
+body.home.page-id-2387 .sk-home .sk-showroom-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr) minmax(0, 0.78fr);
+  align-items: center;
+  gap: clamp(1.15rem, 3vw, 3rem);
+}
+
+body.home.page-id-2387 .sk-home .sk-showroom h2 { color: var(--skcg-off-white); }
+body.home.page-id-2387 .sk-home .sk-showroom .sk-eyebrow,
+body.home.page-id-2387 .sk-home .sk-showroom-label { color: var(--skcg-neutral-accent); }
+body.home.page-id-2387 .sk-home .sk-showroom-image { margin: 0; }
+body.home.page-id-2387 .sk-home .sk-showroom-image img { display: block; inline-size: 100%; }
+body.home.page-id-2387 .sk-home .sk-showroom .wp-block-button__link {
+  background: var(--skcg-neutral-accent);
+  color: var(--skcg-charcoal);
+  border-color: var(--skcg-neutral-accent);
+}
+body.home.page-id-2387 .sk-home .sk-showroom .wp-block-button__link:hover {
+  background: var(--skcg-neutral-hover);
+}
+
+/* Other existing homepage sections (Journal etc.) inherit the neutral paper palette. */
+body.home.page-id-2387 .sk-home :is(.sk-journal, .sk-journal-band, .sk-blog-section) {
+  background: var(--skcg-off-white);
+  color: var(--skcg-ink);
+}
+
+body.home.page-id-2387 .sk-home .sk-text-link a {
+  text-decoration-color: var(--skcg-neutral-accent);
+  text-underline-offset: 0.3em;
+}
+
+body.home.page-id-2387 .sk-home :is(a, button, input, select, textarea):focus-visible {
+  outline: 3px solid var(--skcg-neutral-on-light);
+  outline-offset: 3px;
+}
+
+body.home.page-id-2387 .sk-home :is(.sk-brand-story-band, .sk-trust-band, .sk-showroom)
+  :is(a, button, input, select, textarea):focus-visible {
+  outline-color: var(--skcg-neutral-accent);
+}
+
+/* Viewport rules: preserve section order and existing carousel JavaScript. */
+@media (max-width: 1199px) {
+  body.home.page-id-2387 .sk-home .sk-category-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  body.home.page-id-2387 .sk-home .sk-showroom-inner {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+  body.home.page-id-2387 .sk-home .sk-showroom-address {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 900px) {
+  body.home.page-id-2387 .sk-home .sk-category-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  body.home.page-id-2387 .sk-home .sk-trust-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 767px) {
+  body.home.page-id-2387 { --skcg-gutter: clamp(1rem, 4.8vw, 1.5rem); }
+
+  body.home.page-id-2387 .sk-home :is(.sk-brand-story, .sk-showroom-inner) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  body.home.page-id-2387 .sk-home .sk-brand-story,
+  body.home.page-id-2387 .sk-home .sk-showroom-inner {
+    gap: clamp(1.3rem, 5vw, 2.1rem);
+  }
+
+  body.home.page-id-2387 .sk-home .sk-showroom-address {
+    grid-column: auto;
+  }
+
+  body.home.page-id-2387 .sk-home .sk-category-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  body.home.page-id-2387 .sk-home .sk-category-card img {
+    block-size: clamp(8.25rem, 30vw, 13rem);
+  }
+
+  body.home.page-id-2387 .sk-home .sk-section-heading {
+    align-items: flex-start;
+  }
+
+  body.home.page-id-2387 .sk-home .sk-hero-slide--media-only {
+    height: clamp(20rem, min(68svh, 88vw), 32rem);
+  }
+}
+
+@media (max-width: 420px) {
+  body.home.page-id-2387 .sk-home .sk-trust-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  body.home.page-id-2387 .sk-home .sk-category-card h3 {
+    font-size: 0.93rem;
+    padding: 0.75rem;
+  }
+  body.home.page-id-2387 .sk-home .sk-brand-story-image img { aspect-ratio: 1.05 / 1; }
+}
+
+@media (max-width: 350px) {
+  body.home.page-id-2387 { --skcg-gutter: 0.875rem; }
+  body.home.page-id-2387 .sk-home .sk-category-grid { grid-template-columns: minmax(0, 1fr); }
+  body.home.page-id-2387 .sk-home .sk-category-card img { block-size: 12rem; }
+}
+
+/* Preserve the tablet slide controls as a separate flow row so they cannot
+   cover slide copy; the existing mobile rule already does this below 768px. */
+@media (min-width: 768px) and (max-width: 900px) {
+  body.home.page-id-2387 .sk-home .sk-hero-slide--media-only {
+    height: clamp(23rem, min(68svh, 46vw), 34rem);
+  }
+
+  body.home.page-id-2387 .sk-home .sk-hero-slider.is-enhanced > .sk-hero-controls {
+    position: static;
+    width: max-content;
+    margin: .5rem 1rem .75rem auto;
+  }
+}
+
+@media (min-width: 901px) {
+  body.home.page-id-2387 .sk-home .sk-hero-slide {
+    height: clamp(23rem, min(68svh, 46vw), 48rem);
+  }
+}
+
+/* A short landscape viewport gets a shorter media-only slide. */
+@media (max-height: 560px) and (orientation: landscape) {
+  body.home.page-id-2387 .sk-home .sk-hero-slide--media-only {
+    height: clamp(16rem, calc(100svh - 6rem), 24rem);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body.home.page-id-2387 .sk-home { scroll-behavior: auto; }
+}
+
+/* Keep the native details-based product search panel inside narrow viewports. */
+@media (max-width: 900px) {
+  body.home.page-id-2387 .sk-site-header .sk-header-search[open] .sk-header-search__panel {
+    position: fixed;
+    top: calc(var(--wp-admin--admin-bar--height, 0px) + 7.25rem);
+    left: 50%;
+    right: auto;
+    width: min(calc(100vw - 2rem), 34rem);
+    max-width: calc(100vw - 2rem);
+    box-sizing: border-box;
+    transform: translateX(-50%);
+  }
+}
+
+/* SKCOM-HOME-02: remove only the two measured, empty footer seams.
+ * Core adds 24px before the footer template part. The utility dock moves its
+ * real controls out of two shortcode paragraphs, leaving empty margins behind.
+ * Independent floating controls remain outside the footer flow.
+ */
+body.home.page-id-2387 .sk-home-main + footer.wp-block-template-part {
+  margin-block-start: 0;
+}
+
+body.home.page-id-2387 .sk-site-footer > p:empty {
+  margin-block: 0;
+}
+
+/* WooCommerce colours the actual account link independently of its wrapper. */
+/* Shared expanded/hover rules also consume these navigation-only tokens. */
+body.home.page-id-2387 .sk-site-header nav.sk-primary-navigation {
+  --sk-orange: var(--skcg-neutral-accent);
+  --sk-orange-ink: var(--skcg-neutral-accent);
+  --sk-canvas: var(--skcg-graphite);
+}
+
+body.home.page-id-2387 .sk-site-header .wc-block-customer-account__link {
+  color: var(--skcg-off-white);
+  min-inline-size: 44px;
+  min-block-size: 44px;
+}
+
+body.home.page-id-2387 .sk-site-header .wc-block-customer-account__link:hover {
+  color: var(--skcg-neutral-accent);
+}
+
+body.home.page-id-2387 .sk-site-header :is(.sk-header-search__trigger, .wc-block-mini-cart__button):hover,
+body.home.page-id-2387 .sk-site-header .sk-header-search[open] > .sk-header-search__trigger {
+  background-color: var(--skcg-graphite);
+  color: var(--skcg-neutral-accent);
+}
+
+@media (max-width: 1024px) {
+  body.home.page-id-2387 .sk-site-header .sk-primary-navigation > .wp-block-navigation__responsive-container-open {
+    color: var(--skcg-off-white);
+  }
+
+  /* Override the existing mobile-only display:none !important on this block. */
+  body.home.page-id-2387 .sk-site-header .sk-header-tools .wp-block-woocommerce-customer-account {
+    display: block !important;
+  }
+
+  body.home.page-id-2387 .sk-site-header :is(.sk-header-search__trigger, .wc-block-mini-cart__button,
+    .wp-block-navigation__responsive-container-open, .wp-block-navigation__responsive-container-close) {
+    min-inline-size: 44px;
+    min-block-size: 44px;
+  }
+
+  /* Reuse the shared drawer rules, including their existing important colours,
+   * with the homepage's established tokens. Search panels are outside the drawer.
+   */
+  body.home.page-id-2387 .sk-site-header .wp-block-navigation__responsive-container.is-menu-open {
+    --sk-surface: var(--skcg-charcoal);
+    --sk-ink: var(--skcg-off-white);
+    --sk-orange: var(--skcg-neutral-accent);
+    --sk-orange-ink: var(--skcg-neutral-accent);
+    --sk-dark: var(--skcg-charcoal);
+    --sk-line: var(--skcg-neutral-accent);
+  }
+
+  body.home.page-id-2387 .sk-site-header .wp-block-navigation__responsive-container-close {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  body.home.page-id-2387 .sk-site-header .sk-primary-navigation .sk-nav-showroom-cta > .wp-block-navigation-item__content {
+    color: var(--skcg-charcoal);
+    justify-content: center;
+  }
+
+  body.home.page-id-2387 .sk-site-header .sk-primary-navigation .sk-nav-showroom-cta > .wp-block-navigation-item__content:is(:hover, :focus-visible) {
+    background-color: var(--skcg-neutral-hover);
+    border-color: var(--skcg-neutral-hover);
+    color: var(--skcg-charcoal);
+  }
+}
+
+/* SKCOM-HOME-03: complete the monochrome palette through shared theme components. */
+body.home.page-id-2387 .sk-home :is(.sk-hero, .sk-hero-slider, .sk-hero-slideshow, .sk-home-hero) {
+  background-color: var(--skcg-charcoal);
+}
+body.home.page-id-2387 .sk-home .sk-hero-copy {
+  background: var(--skcg-off-white);
+  color: var(--skcg-charcoal);
+}
+body.home.page-id-2387 .sk-home .sk-hero-copy .sk-eyebrow,
+body.home.page-id-2387 .sk-home .sk-hero-copy .sk-hero-lead { color: var(--skcg-slate); }
+body.home.page-id-2387 .sk-home .sk-hero-copy .sk-hero-title { color: var(--skcg-charcoal); }
+body.home.page-id-2387 .sk-home .sk-hero-copy .wp-block-button__link {
+  background: var(--skcg-charcoal);
+  border-color: var(--skcg-charcoal);
+  color: var(--skcg-off-white);
+}
+body.home.page-id-2387 .sk-home .sk-hero-copy .wp-block-button__link:hover {
+  background: var(--skcg-graphite);
+  border-color: var(--skcg-graphite);
+  color: var(--skcg-white);
+}
+body.home.page-id-2387 .sk-site-header .sk-primary-navigation .wp-block-navigation__submenu-container :is(.wp-block-navigation-item__content:hover, .wp-block-navigation-item__content:focus-visible) {
+  background: var(--skcg-slate);
+  color: var(--skcg-white);
+}
+body.home.page-id-2387 .sk-site-header .sk-header-tools :is(.wc-block-mini-cart__button, .sk-cart-fallback a):is(:hover, :focus-visible, :active, [aria-expanded="true"]) {
+  background: rgba(232, 233, 230, 0.14);
+  color: var(--skcg-neutral-accent);
+}
+body.home.page-id-2387 .sk-site-header .sk-header-tools .wc-block-mini-cart__button:focus-visible,
+body.home.page-id-2387 .sk-site-header .sk-header-tools .sk-cart-fallback a:focus-visible {
+  outline: 3px solid var(--skcg-soft-grey);
+  box-shadow: 0 0 0 1px var(--skcg-charcoal);
+}
+
+body.home.page-id-2387 .sk-home :is(.sk-trust-band, .sk-brand-story-band, .sk-showroom)
+  .sk-text-link a:hover { color: var(--skcg-white); }
+body.home.page-id-2387 .sk-home .sk-trust-item .wp-block-button__link {
+  background: transparent;
+  border-color: var(--skcg-off-white);
+  color: var(--skcg-off-white);
+}
+body.home.page-id-2387 .sk-home .sk-trust-item .wp-block-button__link:hover {
+  background: var(--skcg-soft-grey);
+  border-color: var(--skcg-soft-grey);
+  color: var(--skcg-charcoal);
+}
+body.home.page-id-2387 .sk-home .sk-showroom .wp-block-button__link {
+  background: var(--skcg-off-white);
+  border-color: var(--skcg-off-white);
+  color: var(--skcg-charcoal);
+}
+body.home.page-id-2387 .sk-home .sk-showroom .wp-block-button__link:hover {
+  background: var(--skcg-soft-grey);
+  border-color: var(--skcg-soft-grey);
+  color: var(--skcg-charcoal);
+}
+body.home.page-id-2387 .sk-home :is(a, button, input, select, textarea):focus-visible {
+  outline-color: var(--skcg-neutral-on-light);
+}
+body.home.page-id-2387 .sk-home :is(.sk-brand-story-band, .sk-trust-band, .sk-showroom)
+  :is(a, button, input, select, textarea):focus-visible { outline-color: var(--skcg-soft-grey); }
+body.home.page-id-2387 .sk-site-header :is(a, button, summary):focus-visible {
+  outline-color: var(--skcg-soft-grey);
+}
+/* Neutralize remaining fixed theme colors on homepage-only media and utility controls. */
+body.home.page-id-2387 .sk-home .sk-hero-controls {
+  background: rgba(245, 245, 242, 0.96);
+}
+body.home.page-id-2387 .sk-home .sk-hero-control {
+  border-color: var(--skcg-slate);
+}
+body.home.page-id-2387 .sk-home :is(.sk-hero-control, .sk-hero-dot):hover {
+  background: var(--skcg-soft-grey);
+  border-color: var(--skcg-slate);
+}
+body.home.page-id-2387 .sk-home .sk-hero-dot[aria-current="true"]::before {
+  background: var(--skcg-charcoal);
+}
+body.home.page-id-2387 .sk-home .sk-hero-video-play:hover {
+  background: var(--skcg-graphite);
+  border-color: var(--skcg-white);
+}
+body.home.page-id-2387 .sk-home .sk-category-card figure {
+  background: var(--skcg-soft-grey);
+}
+body.home.page-id-2387 .sk-home .sk-new-arrivals .sk-view-all a {
+  border-color: var(--skcg-slate);
+  color: var(--skcg-charcoal);
+}
+body.home.page-id-2387 .sk-home .sk-new-arrivals .sk-view-all a::after {
+  color: var(--skcg-slate);
+}
+body.home.page-id-2387 .sk-home .sk-carousel-control {
+  border-color: var(--skcg-slate);
+  background: var(--skcg-soft-grey);
+  color: var(--skcg-charcoal);
+}
+body.home.page-id-2387 .sk-home .sk-carousel-control--next {
+  border-color: var(--skcg-charcoal);
+  background: var(--skcg-charcoal);
+  color: var(--skcg-white);
+}
+body.home.page-id-2387 .sk-home .sk-carousel-control:hover:not(:disabled) {
+  border-color: var(--skcg-graphite);
+  background: var(--skcg-graphite);
+  color: var(--skcg-white);
+}
+body.home.page-id-2387 .sk-home .sk-carousel-control:focus-visible {
+  outline: 3px solid var(--skcg-slate);
+}
+body.home.page-id-2387 .sk-home .sk-journal-more a {
+  border-color: var(--skcg-slate);
+  color: var(--skcg-charcoal);
+}
+body.home.page-id-2387 .sk-home .sk-journal-more a:hover {
+  border-color: var(--skcg-graphite);
+  background: var(--skcg-soft-grey);
+  color: var(--skcg-charcoal);
+}
+body.home.page-id-2387 .sk-home .sk-journal-more a:focus-visible {
+  outline: 3px solid var(--skcg-slate);
+}
+body.home.page-id-2387 .sk-home .sk-showroom-image {
+  background: var(--skcg-soft-grey);
+}
+body.home.page-id-2387 .sk-home .sk-showroom-copy > p:not(.sk-eyebrow) {
+  color: var(--skcg-soft-grey);
+}
+body.home.page-id-2387 .sk-home .sk-showroom-address {
+  background: var(--skcg-graphite);
+  color: var(--skcg-off-white);
+}
+body.home.page-id-2387 .sk-home .sk-showroom-address :is(p, a) {
+  color: var(--skcg-off-white);
+}
+body.home.page-id-2387 .sk-home .sk-showroom-address .sk-showroom-label {
+  color: var(--skcg-soft-grey);
+}
+body.home.page-id-2387 .sk-home .sk-showroom-address a {
+  text-decoration-color: var(--skcg-soft-grey);
+}
+body.home.page-id-2387 .sk-home .sk-showroom-address .sk-contact-link--whatsapp {
+  border-color: #25d366;
+  background: rgba(37, 211, 102, 0.1);
+  color: var(--skcg-white);
+}
+body.home.page-id-2387 .sk-home .sk-showroom-address .sk-contact-link--whatsapp:hover {
+  border-color: #25d366;
+  background: rgba(37, 211, 102, 0.18);
+  color: var(--skcg-white);
+}
+body.home.page-id-2387 .sk-home :is(.wp-block-button__link, .wp-element-button, .wc-block-components-button,
+  .woocommerce a.button, .woocommerce button.button) {
+  border-color: var(--skcg-charcoal);
+  background: var(--skcg-charcoal);
+  color: var(--skcg-off-white);
+}
+body.home.page-id-2387 .sk-home :is(.wp-block-button__link, .wp-element-button, .wc-block-components-button,
+  .woocommerce a.button, .woocommerce button.button):hover {
+  border-color: var(--skcg-graphite);
+  background: var(--skcg-graphite);
+  color: var(--skcg-white);
+}
+body.home.page-id-2387 .sk-home .sk-showroom .wp-block-button__link {
+  background: var(--skcg-off-white);
+  border-color: var(--skcg-off-white);
+  color: var(--skcg-charcoal);
+}
+body.home.page-id-2387 .sk-home .sk-showroom .wp-block-button__link:hover {
+  background: var(--skcg-soft-grey);
+  border-color: var(--skcg-soft-grey);
+  color: var(--skcg-charcoal);
+}
+/* Keep the homepage header fallback cart and showroom CTA in the approved palette. */
+body.home.page-id-2387 .sk-site-header .sk-header-tools .sk-cart-fallback a {
+  color: var(--skcg-off-white);
+}
+
+
+/* Keep the fixed chat pill clear of hero text on short mobile viewports. */
+@media (min-width: 768px) and (max-width: 900px) and (max-height: 480px) {
+  body.home.page-id-2387 .sk-home .sk-hero-copy {
+    left: auto;
+    right: var(--skcg-gutter);
+  }
+}
+
+
+/* Neutralise inherited warm editorial accents within the homepage only. */
+body.home.page-id-2387 .sk-home .sk-journal-band .sk-blog-card-category,
+body.home.page-id-2387 .sk-home .sk-journal-band .sk-blog-card-excerpt .wp-block-post-excerpt__more-link {
+  color: var(--skcg-slate);
+}
+body.home.page-id-2387 .sk-home .sk-journal-band .sk-blog-card-category a {
+  color: inherit;
+}
+body.home.page-id-2387 .sk-home .sk-journal-band .sk-blog-card-excerpt .wp-block-post-excerpt__more-link:hover {
+  color: var(--skcg-charcoal);
+}
+body.home.page-id-2387 .sk-home .sk-journal-band :is(.sk-blog-card-category a,
+  .sk-blog-card-excerpt .wp-block-post-excerpt__more-link):focus-visible {
+  outline: 3px solid var(--skcg-charcoal);
+  outline-offset: 3px;
+}
+body.home.page-id-2387 .sk-home .sk-journal-band .sk-blog-card-image,
+body.home.page-id-2387 .sk-home .sk-new-arrivals .wc-block-components-product-image {
+  background-color: var(--skcg-soft-grey);
+}
+body.home.page-id-2387 .sk-site-footer .sk-footer-bottom,
+body.home.page-id-2387 .sk-site-footer .sk-footer-bottom :is(p, a) {
+  color: var(--skcg-soft-grey);
+}
+
+/* Replace the delivery callout's shared bronze details on this homepage. */
+body.home.page-id-2387 .sk-home .sk-trust-promo .sk-delivery-promo {
+  border-color: rgba(232, 233, 230, 0.35);
+}
+body.home.page-id-2387 .sk-home .sk-trust-promo .sk-delivery-promo__claim a {
+  color: var(--skcg-off-white);
+}
+body.home.page-id-2387 .sk-home .sk-trust-promo .sk-delivery-promo__note {
+  color: var(--skcg-soft-grey);
+}
+body.home.page-id-2387 .sk-home .sk-trust-promo .sk-delivery-promo > .sk-text-link a {
+  border-color: var(--skcg-neutral-accent);
+  color: var(--skcg-off-white);
+}
+body.home.page-id-2387 .sk-home .sk-trust-promo .sk-delivery-promo > .sk-text-link a:hover {
+  border-color: var(--skcg-white);
+  background: rgba(232, 233, 230, 0.14);
+  color: var(--skcg-white);
+}
+body.home.page-id-2387 .sk-home .sk-trust-promo .sk-delivery-promo > .sk-text-link a:focus-visible {
+  outline: 3px solid var(--skcg-soft-grey);
+  outline-offset: 3px;
+}
+
+/* Keep the fixed chat pill clear of the brand-story CTA on tablet portrait. */
+
+
+/* Keep the mobile floating pill in the open image corner above hero copy. */
+
+
+/* Keep the same open-corner position on very short phones. */
+
+
+/* Use the clear right edge on short tablet-landscape screens. */
+
+
+/* Return the mobile/tablet chat pill to its safe floating corner after scrolling. */
+
+
+
+
+/* SKCOM-HOME-03B: compact or hide the floating chat link only while its full
+   pill has no clear position around an interactive homepage element. */
+
+/* Homepage product buttons: dark box at the card's left, centred label, white arrow. */
+body.home.page-id-2387 .sk-home .sk-new-arrivals .sk-product-collection .wp-block-woocommerce-product-button .wc-block-components-product-button__button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  width: auto;
+  min-width: 8.5rem;
+  margin: 0;
+  padding: .6rem 1.1rem;
+  text-align: center;
+}
+body.home.page-id-2387 .sk-home .wc-block-components-product-button__button::after,
+body.home.page-id-2387 .sk-home .wc-block-components-product-button__button:hover::after { color: #fff; }
+body.home.page-id-2387 .sk-home .wc-block-components-product-button__button svg,
+body.home.page-id-2387 .sk-home .wc-block-components-product-button__button svg path { color: #fff; fill: #fff; }

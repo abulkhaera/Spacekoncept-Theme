@@ -1,0 +1,369 @@
+/*
+ * SKCOM-ABOUT-04 | About Us presentation, staging candidate
+ * Page 2393 ONLY. Preserve page markup, content, images, links and templates.
+ * Design follows the approved SKCOM-HOME-03 charcoal-black palette.
+ * Intentionally does not style the shared header, footer or commerce.
+ */
+body.page-id-2393.sk-pages12-marketing .sk-pages-04 {
+  --ska-charcoal: #1b1d1c;
+  --ska-graphite: #303330;
+  --ska-accent-on-dark: #F5F5F2;
+  --ska-accent-hover: #E8E9E6;
+  --ska-accent-light: #555A57;
+  --ska-ivory: #F5F5F2;
+  --ska-white: #FFFFFF;
+  --ska-ink: #1B1D1C;
+  --ska-line: #E8E9E6;
+  background: var(--ska-ivory);
+  color: var(--ska-ink);
+}
+body.page-id-2393.sk-pages12-marketing .sk-pages-04 :where(img, video, iframe) {
+  max-inline-size: 100%;
+}
+body.page-id-2393.sk-pages12-marketing .sk-pages-04 :where(.sk-page-hero__copy, .sk-page-section, .sk-page-grid, .sk-page-grid > *, .sk-page-split > *, .sk-page-card, .sk-page-cta) {
+  min-inline-size: 0;
+}
+body.page-id-2393.sk-pages12-marketing .sk-page-hero {
+  grid-template-columns: minmax(0, 1.03fr) minmax(0, 1fr);
+  min-block-size: clamp(390px, 58svh, 650px);
+  margin-block: 0 !important;
+  border: 0;
+  background: var(--ska-charcoal);
+  color: var(--ska-ivory);
+}
+body.page-id-2393.sk-pages12-marketing .sk-page-hero__copy {
+  align-self: center;
+  padding: clamp(2.5rem, 5.5vw, 6rem) clamp(1.35rem, 5.5vw, 6rem);
+}
+body.page-id-2393.sk-pages12-marketing .sk-page-hero__copy > * {
+  max-inline-size: 620px;
+}
+body.page-id-2393.sk-pages12-marketing .sk-page-hero .sk-page-eyebrow {
+  color: var(--ska-accent-on-dark);
+  font-size: .76rem;
+  font-weight: 700;
+  letter-spacing: .16em;
+}
+body.page-id-2393.sk-pages12-marketing .sk-page-hero h1 {
+  color: var(--ska-ivory);
+  font-size: clamp(2.45rem, 4.6vw, 5rem);
+  line-height: 1.08;
+  letter-spacing: -.035em;
+  max-inline-size: 14ch;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+}
+body.page-id-2393.sk-pages12-marketing .sk-page-hero__copy p:not(.sk-page-eyebrow) {
+  color: #E8E9E6;
+  font-size: clamp(1rem, 1.15vw, 1.18rem);
+  line-height: 1.65;
+  max-inline-size: 58ch;
+}
+body.page-id-2393.sk-pages12-marketing .sk-page-hero .sk-page-hero__image {
+  margin: 0;
+  min-block-size: inherit;
+  overflow: hidden;
+}
+body.page-id-2393.sk-pages12-marketing .sk-page-hero__image img {
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+body.page-id-2393.sk-pages12-marketing .sk-page-section {
+  width: min(calc(100% - 2.5rem), 1240px);
+  margin-inline: auto !important;
+  padding-block: clamp(3rem, 5.3vw, 6rem);
+}
+body.page-id-2393.sk-pages12-marketing .sk-page-section + .sk-page-section {
+  border-block-start: 1px solid var(--ska-line);
+}
+body.page-id-2393.sk-pages12-marketing .sk-pages-04 h2 {
+  color: var(--ska-ink);
+  font-size: clamp(1.8rem, 2.8vw, 3.15rem);
+  line-height: 1.16;
+  letter-spacing: -.025em;
+  text-wrap: balance;
+}
+body.page-id-2393.sk-pages12-marketing .sk-pages-04 h3 {
+  color: var(--ska-graphite);
+  font-size: clamp(1.15rem, 1.65vw, 1.55rem);
+  line-height: 1.28;
+}
+body.page-id-2393.sk-pages12-marketing .sk-page-section :where(p, li) {
+  color: #555A57;
+  line-height: 1.75;
+  overflow-wrap: break-word;
+}
+body.page-id-2393.sk-pages12-marketing .sk-page-section > p {
+  max-inline-size: 78ch;
+}
+body.page-id-2393.sk-pages12-marketing .sk-page-section .sk-page-eyebrow {
+  color: var(--ska-accent-light);
+}
+body.page-id-2393.sk-pages12-marketing .sk-page-grid {
+  gap: clamp(.9rem, 2.2vw, 1.65rem);
+}
+body.page-id-2393.sk-pages12-marketing .sk-page-card {
+  padding: clamp(1.2rem, 2.2vw, 2rem);
+  border: 1px solid var(--ska-line);
+  border-block-start: 3px solid var(--ska-accent-light);
+  border-radius: 3px;
+  background: var(--ska-white);
+  box-shadow: 0 10px 30px rgb(27 29 28 / 4%);
+}
+body.page-id-2393.sk-pages12-marketing .sk-page-card + .sk-page-card {
+  border-inline-start: 1px solid var(--ska-line);
+  padding-inline-start: clamp(1.2rem, 2.2vw, 2rem);
+}
+body.page-id-2393.sk-pages12-marketing .sk-page-card :where(h3, p):last-child {
+  margin-block-end: 0;
+}
+body.page-id-2393.sk-pages12-marketing .sk-page-split {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(1.75rem, 4.5vw, 4.5rem);
+  align-items: center;
+}
+body.page-id-2393.sk-pages12-marketing .sk-page-feature-image {
+  margin: 0;
+  border-radius: 3px;
+  overflow: hidden;
+  background: #E8E9E6;
+}
+body.page-id-2393.sk-pages12-marketing .sk-page-feature-image img {
+  display: block;
+  inline-size: 100%;
+  block-size: auto;
+}
+body.page-id-2393.sk-pages12-marketing .sk-page-category-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: clamp(1.5rem, 4vw, 3rem);
+  row-gap: .7rem;
+  margin-block: 1.5rem;
+  padding-inline-start: 1.5rem;
+}
+body.page-id-2393.sk-pages12-marketing .sk-page-category-list li {
+  padding-inline-start: .3rem;
+  break-inside: avoid;
+  line-height: 1.55;
+}
+body.page-id-2393.sk-pages12-marketing .sk-page-category-list li::marker {
+  color: var(--ska-accent-light);
+}
+body.page-id-2393.sk-pages12-marketing .sk-pages-04 :where(.sk-page-action a, .sk-page-directions a, .wp-block-button__link) {
+  min-block-size: 44px;
+  border: 1px solid var(--ska-accent-on-dark);
+  border-radius: 3px;
+  background: var(--ska-accent-on-dark);
+  color: var(--ska-charcoal);
+  font-weight: 650;
+  text-decoration: none;
+  transition: background-color .15s ease, border-color .15s ease, color .15s ease;
+}
+body.page-id-2393.sk-pages12-marketing .sk-pages-04 :where(.sk-page-action a, .sk-page-directions a, .wp-block-button__link):hover {
+  border-color: var(--ska-accent-hover);
+  background: var(--ska-accent-hover);
+  color: var(--ska-charcoal);
+}
+body.page-id-2393.sk-pages12-marketing .sk-page-cta {
+  background: var(--ska-charcoal);
+  color: var(--ska-ivory);
+  border-block-start: 3px solid var(--ska-accent-on-dark);
+  padding: clamp(2rem, 5vw, 4.5rem);
+}
+body.page-id-2393.sk-pages12-marketing .sk-page-cta :where(h2, h3, p) {
+  color: var(--ska-ivory);
+}
+body.page-id-2393.sk-pages12-marketing .sk-page-cta :where(p, li) {
+  color: #E8E9E6;
+}
+body.page-id-2393.sk-pages12-marketing .sk-page-cta .wp-block-button:nth-child(n+2) .wp-block-button__link {
+  border-color: var(--ska-accent-on-dark);
+  background: transparent;
+  color: var(--ska-ivory);
+}
+body.page-id-2393.sk-pages12-marketing .sk-page-cta .wp-block-button:nth-child(n+2) .wp-block-button__link:hover {
+  background: var(--ska-accent-on-dark);
+  color: var(--ska-charcoal);
+}
+body.page-id-2393.sk-pages12-marketing .sk-pages-04 a:not(.wp-block-button__link):not(.sk-page-action a):not(.sk-page-directions a) {
+  text-decoration-thickness: .075em;
+  text-underline-offset: .2em;
+}
+body.page-id-2393.sk-pages12-marketing .sk-pages-04 :where(a, button, input, select, textarea, summary):focus-visible {
+  outline: 3px solid var(--ska-accent-light);
+  outline-offset: 4px;
+}
+body.page-id-2393.sk-pages12-marketing .sk-page-hero :where(a, button):focus-visible,
+body.page-id-2393.sk-pages12-marketing .sk-page-cta :where(a, button):focus-visible {
+  outline-color: var(--ska-accent-hover);
+}
+@media (max-width: 1024px) {
+  body.page-id-2393.sk-pages12-marketing .sk-page-hero {
+    min-block-size: 390px;
+  }
+  body.page-id-2393.sk-pages12-marketing .sk-page-hero__copy {
+    padding: clamp(2rem, 4vw, 3.5rem);
+  }
+  body.page-id-2393.sk-pages12-marketing .sk-page-grid--four {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 767px) {
+  body.page-id-2393.sk-pages12-marketing .sk-page-hero {
+    grid-template-columns: 1fr;
+    min-block-size: 0;
+  }
+  body.page-id-2393.sk-pages12-marketing .sk-page-hero__copy {
+    padding: clamp(2rem, 6vw, 3rem) max(1.25rem, 5vw);
+  }
+  body.page-id-2393.sk-pages12-marketing .sk-page-hero h1 {
+    max-inline-size: 20ch;
+    font-size: clamp(2.15rem, 8.5vw, 3.2rem);
+  }
+  body.page-id-2393.sk-pages12-marketing .sk-page-hero .sk-page-hero__image {
+    min-block-size: 0;
+    block-size: auto;
+  }
+  body.page-id-2393.sk-pages12-marketing .sk-page-hero__image img {
+    block-size: auto;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+  }
+  body.page-id-2393.sk-pages12-marketing .sk-page-section {
+    width: calc(100% - 2.5rem);
+    padding-block: clamp(2.35rem, 8vw, 3.5rem);
+  }
+  body.page-id-2393.sk-pages12-marketing .sk-page-split,
+  body.page-id-2393.sk-pages12-marketing .sk-page-grid:not(.sk-page-grid--four) {
+    grid-template-columns: 1fr;
+  }
+  body.page-id-2393.sk-pages12-marketing .sk-page-grid--four {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  body.page-id-2393.sk-pages12-marketing .sk-page-card + .sk-page-card {
+    border-block-start: 3px solid var(--ska-accent-light);
+  }
+}
+@media (max-width: 430px) {
+  body.page-id-2393.sk-pages12-marketing .sk-page-category-list,
+  body.page-id-2393.sk-pages12-marketing .sk-page-grid--four {
+    grid-template-columns: 1fr;
+  }
+  body.page-id-2393.sk-pages12-marketing .sk-page-cta {
+    padding-inline: 1.3rem;
+  }
+  body.page-id-2393.sk-pages12-marketing .sk-page-cta .wp-block-buttons {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+  }
+  body.page-id-2393.sk-pages12-marketing .sk-page-cta .wp-block-button,
+  body.page-id-2393.sk-pages12-marketing .sk-page-cta .wp-block-button__link {
+    width: 100%;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  body.page-id-2393.sk-pages12-marketing .sk-pages-04 :where(.sk-page-action a, .sk-page-directions a, .wp-block-button__link) {
+    transition: none;
+  }
+}
+
+/* Staging follow-up: override the page-wide dark heading color inside the charcoal CTA. */
+body.page-id-2393.sk-pages12-marketing .sk-page-cta h2,
+body.page-id-2393.sk-pages12-marketing .sk-page-cta h3 {
+  color: var(--ska-ivory);
+}
+
+/* SKCOM-ABOUT-02: align page card rows and organise the lower content. */
+body.page-id-2393.sk-pages12-marketing .sk-page-grid:not(.sk-page-grid--four) {
+  align-items: stretch;
+}
+body.page-id-2393.sk-pages12-marketing .sk-page-grid:not(.sk-page-grid--four) > .sk-page-card {
+  display: flex;
+  flex-direction: column;
+  min-inline-size: 0;
+  margin-block-start: 0 !important;
+  border-radius: 5px;
+  box-shadow: 0 12px 28px rgb(27 29 28 / 6%);
+}
+body.page-id-2393.sk-pages12-marketing .sk-page-grid:not(.sk-page-grid--four) > .sk-page-card > :where(h3, p) {
+  margin-block: 0;
+}
+body.page-id-2393.sk-pages12-marketing .sk-page-grid:not(.sk-page-grid--four) > .sk-page-card > h3 {
+  margin-block-end: .7rem;
+}
+body.page-id-2393.sk-pages12-marketing .sk-page-grid:not(.sk-page-grid--four) > .sk-page-card > p + p {
+  margin-block-start: .8rem;
+}
+body.page-id-2393.sk-pages12-marketing .sk-page-split > .sk-page-feature-image img {
+  aspect-ratio: 1.12;
+  object-fit: cover;
+  object-position: center;
+}
+body.page-id-2393.sk-pages12-marketing .sk-page-grid--two {
+  align-items: stretch;
+}
+body.page-id-2393.sk-pages12-marketing .sk-page-grid--two > .sk-page-copy {
+  min-inline-size: 0;
+  padding: clamp(1rem, 2vw, 1.5rem);
+  border: 1px solid var(--ska-line);
+  border-radius: 5px;
+  background: var(--ska-white);
+  box-shadow: 0 10px 26px rgb(27 29 28 / 4%);
+}
+body.page-id-2393.sk-pages12-marketing .sk-page-grid--two > .sk-page-copy > .sk-page-feature-image {
+  margin-block-end: 1.1rem;
+}
+body.page-id-2393.sk-pages12-marketing .sk-page-grid--two > .sk-page-copy > .sk-page-feature-image img {
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  object-position: center;
+}
+body.page-id-2393.sk-pages12-marketing .sk-page-category-list {
+  column-gap: .6rem;
+  row-gap: .6rem;
+  margin-block: 1rem 0;
+  padding-inline-start: 0;
+  list-style: none;
+}
+body.page-id-2393.sk-pages12-marketing .sk-page-category-list li {
+  display: grid;
+  grid-template-columns: .45rem minmax(0, 1fr);
+  align-items: start;
+  column-gap: .65rem;
+  min-inline-size: 0;
+  padding: .72rem .8rem;
+  border: 1px solid var(--ska-line);
+  border-inline-start: 2px solid var(--ska-accent-light);
+  border-radius: 3px;
+  background: #F5F5F2;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+body.page-id-2393.sk-pages12-marketing .sk-page-category-list li::before {
+  content: "";
+  inline-size: .42rem;
+  block-size: .42rem;
+  margin-block-start: .48rem;
+  border-radius: 50%;
+  background: var(--ska-accent-light);
+}
+body.page-id-2393.sk-pages12-marketing .sk-page-grid--two > .sk-page-copy > p {
+  max-inline-size: 62ch;
+}
+/* SKCOM-ABOUT-03: align the two About page cards containing the category list. */
+@supports selector(.sk-page-grid--two:has(.sk-page-category-list)) {
+  body.page-id-2393.sk-pages12-marketing .sk-pages-04
+  .sk-page-grid--two:has(.sk-page-category-list) > .sk-page-copy {
+    margin-block: 0 !important;
+  }
+
+  /* Keep the complete product diagram visible within the existing image frame. */
+  body.page-id-2393.sk-pages12-marketing .sk-pages-04
+  .sk-page-grid--two:has(.sk-page-category-list) > .sk-page-copy:nth-child(2) > .sk-page-feature-image img {
+    object-fit: contain;
+  }
+}

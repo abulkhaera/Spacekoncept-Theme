@@ -1,0 +1,27 @@
+<!-- wp:template-part {"slug":"header","tagName":"header"} /-->
+
+<!-- wp:group {"tagName":"main","align":"full","className":"sk-editorial-shell sk-search-results","layout":{"type":"default"}} -->
+<main class="wp-block-group alignfull sk-editorial-shell sk-search-results">
+<!-- wp:group {"className":"sk-editorial-header","layout":{"type":"constrained"}} -->
+<div class="wp-block-group sk-editorial-header">
+<!-- wp:search {"label":"Search","showLabel":false,"placeholder":"Search Spacekoncept","buttonText":"Search","buttonPosition":"button-inside"} /-->
+<!-- wp:query-title {"type":"search"} /-->
+</div>
+<!-- /wp:group -->
+<!-- wp:query {"query":{"perPage":12,"pages":0,"offset":0,"postType":"any","order":"desc","orderBy":"relevance","inherit":true},"displayLayout":{"type":"flex","columns":3}} -->
+<!-- wp:post-template -->
+<!-- wp:group {"tagName":"article","className":"sk-editorial-card","layout":{"type":"default"}} -->
+<!-- wp:post-featured-image {"isLink":true,"sizeSlug":"medium"} /-->
+<!-- wp:post-title {"isLink":true,"level":2} /-->
+<!-- wp:post-excerpt /-->
+<!-- /wp:group -->
+<!-- /wp:post-template -->
+<!-- wp:query-no-results -->
+<!-- wp:paragraph {"align":"center"} --><p class="has-text-align-center">No results found. Try a broader search or browse the collection.</p><!-- /wp:paragraph -->
+<!-- /wp:query-no-results -->
+<!-- wp:query-pagination /-->
+<!-- /wp:query -->
+</main>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer","tagName":"footer"} /-->

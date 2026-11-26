@@ -1,0 +1,120 @@
+/* V3 journey components only. Accepted shared/page styling remains unchanged. */
+.sk-v3-quote {
+  --sk-v3-charcoal: #1b1d1c;
+  --sk-v3-graphite: #303330;
+  --sk-v3-slate: #555a57;
+  --sk-v3-grey: #e8e9e6;
+  --sk-v3-paper: #f5f5f2;
+  color: var(--sk-v3-charcoal);
+  background: var(--sk-v3-paper);
+  border: 1px solid var(--sk-v3-grey);
+  border-radius: 8px;
+  padding: clamp(1rem, 2vw, 1.5rem);
+  margin-block: 1rem;
+  max-width: 100%;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.sk-v3-quote *, .sk-v3-quote *::before, .sk-v3-quote *::after { box-sizing: border-box; }
+.sk-v3-quote summary { cursor: pointer; font-weight: 700; padding: .8rem; background: var(--sk-v3-charcoal); color: #fff; border-radius: 4px; }
+.sk-v3-quote details[open] summary { margin-bottom: 1rem; }
+.sk-v3-form { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.sk-v3-wide { grid-column: 1 / -1; }
+.sk-v3-field { display: flex; flex-direction: column; gap: .4rem; min-width: 0; }
+.sk-v3-field[hidden] { display: none; }
+.sk-v3-field label { font-weight: 600; }
+.sk-v3-quote :is(input:not([type=checkbox]):not([type=hidden]), select, textarea) { width: 100%; min-width: 0; max-width: 100%; min-height: 44px; border: 1px solid var(--sk-v3-slate); border-radius: 3px; background: #fff; color: var(--sk-v3-charcoal); font: inherit; padding: .65rem; }
+.sk-v3-quote textarea { resize: vertical; }
+.sk-v3-check { display: flex; align-items: flex-start; gap: .7rem; line-height: 1.5; }
+.sk-v3-check input { flex: 0 0 20px; width: 20px; height: 20px; margin-top: .15rem; accent-color: var(--sk-v3-charcoal); }
+.sk-v3-quote a { color: var(--sk-v3-graphite); text-decoration: underline; text-underline-offset: .2em; }
+.sk-v3-quote .button, .sk-v3-quote-link { background: #1b1d1c; color: #f5f5f2; border: 1px solid #1b1d1c; min-height: 44px; white-space: normal; }
+.sk-v3-quote .button:hover, .sk-v3-quote-link:hover { background: #303330; color: #fff; }
+.sk-v3-quote .button:disabled { background: #e8e9e6; color: #555a57; cursor: not-allowed; opacity: 1; }
+.sk-v3-quote :focus-visible, .sk-v3-quote-link:focus-visible { outline: 3px solid #1b1d1c; outline-offset: 3px; box-shadow: 0 0 0 6px #fff; }
+.sk-v3-message { padding: .8rem; border-left: 4px solid var(--sk-v3-slate); background: #fff; }
+.sk-v3-error { font-weight: 600; color: #303330; }
+.sk-v3-field [aria-invalid=true] { border: 2px solid #303330; }
+.sk-v3-trap { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.sk-v3-indicative { display: block; font-size: .85rem; line-height: 1.5; color: inherit; }
+.sk-v3-price { display: block; font-weight: 600; }
+@media (max-width: 600px) { .sk-v3-form { grid-template-columns: minmax(0, 1fr); } .sk-v3-quote { padding: 1rem; } }
+@media (prefers-reduced-motion: reduce) { .sk-v3-quote * { scroll-behavior: auto; transition: none; } }
+
+/* The existing CART-01 row fix only covers the full Cart. Keep the same native
+   cells and controls accessible inside the narrower mini-cart drawer as well. */
+.wc-block-mini-cart__drawer .wc-block-components-drawer__close { margin-right: 0; }
+.wc-block-mini-cart__drawer [hidden] { display: none !important; }
+.wc-block-mini-cart__drawer .wc-block-components-button.wp-element-button {
+  background: #1b1d1c; color: #f5f5f2; border: 1px solid #1b1d1c;
+}
+.wc-block-mini-cart__drawer .wc-block-components-button.wp-element-button:hover { background: #303330; color: #fff; }
+.wc-block-mini-cart__drawer .wc-block-components-button.wp-element-button.is-style-outline {
+  background: transparent; color: #1b1d1c; border-color: #555a57;
+}
+.wc-block-mini-cart__drawer .wc-block-components-button.wp-element-button.is-style-outline:hover { background: #e8e9e6; }
+.wc-block-mini-cart__drawer .wc-block-components-button:focus-visible { outline: 3px solid #1b1d1c; outline-offset: 3px; box-shadow: 0 0 0 6px #fff; }
+@media (max-width: 480px) {
+  .wc-block-mini-cart__drawer table.wc-block-cart-items {
+    width: 100%; max-width: 100%; table-layout: fixed;
+  }
+  .wc-block-mini-cart__drawer table.wc-block-cart-items .wc-block-cart-items__row {
+    grid-template-columns: 56px minmax(0, 1fr); column-gap: 10px;
+  }
+  .wc-block-mini-cart__drawer table.wc-block-cart-items .wc-block-cart-items__row .wc-block-cart-item__image {
+    grid-column: 1; grid-row: 1 / span 2; width: 56px; min-width: 0; padding: 0;
+  }
+  .wc-block-mini-cart__drawer table.wc-block-cart-items .wc-block-cart-items__row .wc-block-cart-item__image img {
+    display: block; width: 56px; height: 56px; object-fit: cover;
+  }
+  .wc-block-mini-cart__drawer table.wc-block-cart-items .wc-block-cart-items__row .wc-block-cart-item__product {
+    grid-column: 2; grid-row: 1; width: auto; min-width: 0;
+  }
+  .wc-block-mini-cart__drawer table.wc-block-cart-items .wc-block-cart-item__wrap { min-width: 0; }
+  .wc-block-mini-cart__drawer table.wc-block-cart-items .wc-block-cart-items__row .wc-block-cart-item__total {
+    grid-column: 2; grid-row: 2; min-width: 0; justify-content: flex-start; margin-top: .5rem;
+  }
+  .wc-block-mini-cart__drawer table.wc-block-cart-items .wc-block-components-product-name { overflow-wrap: anywhere; }
+}
+
+/* "Request a Quote" on product cards: same size as the homepage product buttons. */
+body a.button.sk-v3-quote-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  justify-self: start;
+  align-self: end;
+  gap: .4em;
+  width: auto;
+  max-width: 100%;
+  min-width: 8.5rem;
+  min-height: 2.35rem;
+  margin: 0;
+  padding: .6rem 1.1rem;
+  font-size: .875rem;
+  font-weight: 650;
+  line-height: 1.2;
+  text-align: center;
+  text-decoration: none;
+  white-space: nowrap;
+  background: #1b1d1c;
+  border: 1px solid #1b1d1c;
+  color: #fff;
+}
+body a.button.sk-v3-quote-link::after { content: "\2192"; color: #fff; transition: transform .18s ease; }
+body a.button.sk-v3-quote-link:hover { background: #303330; border-color: #303330; color: #fff; text-decoration: none; }
+body a.button.sk-v3-quote-link:hover::after { transform: translateX(3px); }
+
+/* 0.5.84: quote-only price text sits below the product name in the hierarchy, on every product card. */
+body :is(.price, .wc-block-components-product-price, .wc-block-grid__product-price) .sk-v3-price {
+  font-size: .9375rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+body :is(.price, .wc-block-components-product-price, .wc-block-grid__product-price) .sk-v3-indicative {
+  margin-top: .15rem;
+  color: var(--sk-muted, #6b665e);
+  font-size: .8125rem;
+  font-weight: 400;
+  line-height: 1.45;
+}

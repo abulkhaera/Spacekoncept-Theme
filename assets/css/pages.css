@@ -1,0 +1,542 @@
+/* Pages-04: native editorial blocks and the admin-editable charcoal footer.
+ * Content, service promises and commercial rules do not belong in this file. */
+.sk-pages-04 { --sk-page-bronze: #92511e; --sk-page-soft: #eee9df; width: 100%; margin: 0 !important; }
+.sk-pages-04 > .wp-block-post-content { max-width: none; margin: 0; }
+.sk-pages-04 :where(h1,h2,h3,.wp-block-heading) { font-family: Georgia, 'Times New Roman', 'Noto Serif SC', serif; font-weight: 400; letter-spacing: -.025em; }
+.sk-pages-04 :where(p,li) { line-height: 1.65; }
+.sk-pages-04 :where(a) { text-underline-offset: .22em; }
+.sk-pages-04 :where(a:hover) { color: var(--sk-page-bronze); }
+.sk-pages-04 :where(a,button,input,select,textarea,summary):focus-visible { outline: 3px solid #92511e; outline-offset: 3px; }
+.sk-pages-04 :where(.sk-page-hero,.sk-page-section,.sk-page-grid,.sk-page-split,.sk-page-service,.sk-page-faq,.sk-page-policy,.sk-page-cta) > * { min-width: 0; }
+.sk-page-hero { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); background: #f2efe7; margin: 0 !important; min-height: 430px; }
+.sk-page-hero__copy { align-self: center; padding: clamp(2rem,4vw,4.5rem) clamp(1.25rem,5vw,5rem); }
+.sk-page-hero__copy > * { max-width: 620px; }
+.sk-pages-04 .sk-page-eyebrow { color: var(--sk-page-bronze); font-size: .73rem; font-weight: 650; line-height: 1.5; letter-spacing: .14em; text-transform: uppercase; margin: 0 0 1.1rem; }
+.sk-page-hero h1 { font-size: clamp(2.5rem,4.5vw,4.65rem); line-height: 1.06; margin: 0 0 1.35rem; text-wrap: balance; }
+.sk-page-hero__copy p:not(.sk-page-eyebrow) { font-size: clamp(1rem,1.1vw,1.16rem); color: #45443e; }
+.sk-page-hero .sk-page-hero__image { margin: 0; height: 100%; width: 100%; min-height: 430px; }
+.sk-page-hero__image img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center; }
+.sk-page-section { width: min(90%,1240px); margin: 0 auto !important; padding: clamp(2rem,4vw,3.75rem) 0; }
+.sk-page-section + .sk-page-section { border-top: 1px solid #ded8cc; }
+.sk-pages-04 h2 { font-size: clamp(1.65rem,2.45vw,2.65rem); margin: 0 0 1rem; }
+.sk-pages-04 h3 { font-size: clamp(1.25rem,1.6vw,1.65rem); margin: 0 0 .65rem; }
+.sk-page-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: clamp(1rem,2.5vw,2.4rem); margin: 0 !important; }
+.sk-page-grid--four { grid-template-columns: repeat(4,minmax(0,1fr)); }
+.sk-page-grid--two,.sk-page-split { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: clamp(1.5rem,4vw,3.5rem); }
+.sk-page-split > * { margin-block-start: 0 !important; }
+.sk-page-feature-image { margin: 0; }
+.sk-page-feature-image img { width: 100%; display: block; aspect-ratio: 1.6; object-fit: cover; }
+.sk-page-card { padding: 1.25rem 0; }
+.sk-page-card + .sk-page-card { border-left: 1px solid #ddd6c9; padding-left: 1.5rem; }
+.sk-page-card p { font-size: .98rem; margin-bottom: .4rem; }
+.sk-page-service { display: flex; flex-direction: column; gap: .8rem; margin: 0 !important; }
+.sk-page-service .wp-block-image { margin: 0; }
+.sk-page-service .wp-block-image img { width: 100%; aspect-ratio: 1.35; object-fit: cover; }
+.sk-page-service h3 { font-size: 1.3rem; }
+.sk-page-service a { color: #764018; font-weight: 600; }
+.sk-page-action a,.sk-page-directions a,.sk-pages-04 .wp-block-button__link,.sk-pages-04 .sk-form button[type=submit] { background: #92511e; color: #fff; border: 1px solid #92511e; border-radius: 4px; display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: .7rem 1.4rem; text-decoration: none; font-size: .96rem; font-weight: 600; }
+.sk-page-action a:hover,.sk-page-directions a:hover,.sk-pages-04 .wp-block-button__link:hover,.sk-pages-04 .sk-form button[type=submit]:hover { background: #714016; color: #fff; }
+.sk-page-cta { background: #252723; color: #fff; padding: clamp(1.6rem,3vw,3rem); }
+.sk-page-cta h2,.sk-page-cta p { color: inherit; }
+.sk-page-location { border-left: 1px solid #ddd6c9; padding-left: clamp(1.5rem,3vw,3rem); }
+.sk-page-location > :first-child { margin-top: 0; }
+.sk-page-map { border: 0; width: 100%; height: 290px; display: block; margin: 1.5rem 0; }
+.sk-pages-04 .sk-business-phone a,.sk-pages-04 .sk-business-email a { color: #764018; overflow-wrap: anywhere; }
+.sk-pages-04 .sk-form-shell { background: none; border: 0; padding: 0; width: 100%; max-width: none; margin: 0; }
+.sk-pages-04 .sk-form { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1rem; }
+.sk-pages-04 .sk-form > * { grid-column: 1/-1; min-width: 0; margin: 0; }
+.sk-pages-04 .sk-form h2 { font-size: clamp(1.6rem,2vw,2.2rem); }
+.sk-pages-04 .sk-form-contact-cta { display: none; }
+.sk-pages-04 .sk-form > .sk-form-field--first_name,.sk-pages-04 .sk-form > .sk-form-field--last_name { grid-column: auto; }
+.sk-pages-04 .sk-form label { font-size: .92rem; font-weight: 600; }
+.sk-pages-04 .sk-form :where(input:not([type=checkbox]),select,textarea) { background: #fff; color: #242522; border: 1px solid #cfc8bd; border-radius: 3px; min-height: 44px; max-width: 100%; width: 100%; padding: .65rem .8rem; font: inherit; }
+.sk-pages-04 .sk-form textarea { resize: vertical; min-height: 130px; }
+.sk-pages-04 .sk-form .sk-form-consent { display: flex; align-items: flex-start; gap: .65rem; font-size: .85rem; font-weight: 400; line-height: 1.55; }
+.sk-pages-04 .sk-form-consent input { flex: none; width: 18px; height: 18px; margin: 3px 0 0; }
+.sk-pages-04 .sk-form button[type=submit] { justify-self: start; }
+.sk-pages-04 .sk-form .sk-form-honeypot { position: absolute; left: -9999px; }
+.sk-pages-04 .sk-form-notice { margin-bottom: 1rem; }
+.sk-page-faq__toolbar { display: grid; gap: 1rem; padding-bottom: 1.5rem; }
+.sk-page-faq__search { display: grid; gap: .4rem; }
+.sk-page-faq__search input { width: 100%; min-height: 44px; padding: .75rem 1rem; background: #fff; border: 1px solid #cfc8bd; border-radius: 4px; font: inherit; }
+.sk-page-faq__filters { display: flex; gap: .5rem; flex-wrap: wrap; }
+.sk-page-faq__filters button { min-height: 44px; border: 1px solid #c9bda9; background: transparent; color: #37352e; padding: .55rem 1rem; border-radius: 24px; font: inherit; font-size: .9rem; }
+.sk-page-faq__filters button[aria-pressed=true] { background: #92511e; border-color: #92511e; color: #fff; }
+.sk-page-faq__group { margin: 1.5rem 0 0; }
+.sk-page-faq__group h2 { font-size: 1.25rem; color: #635747; }
+.sk-pages-04 .sk-page-faq details { border: 1px solid #ddd6ca; border-radius: 4px; background: #faf8f2; padding: 0; margin: .6rem 0; }
+.sk-pages-04 .sk-page-faq summary { cursor: pointer; min-height: 48px; padding: .9rem 1.1rem; line-height: 1.45; font-weight: 600; }
+.sk-pages-04 .sk-page-faq details > :not(summary) { margin: .75rem 1.25rem 1.25rem; }
+.sk-page-faq [hidden] { display: none !important; }
+.sk-page-faq__status { margin: 0; font-size: .85rem; color: #625d53; }
+.sk-page-policy { max-width: 1060px; }
+.sk-page-policy-original { border-top: 1px solid #ddd6ca; padding-top: 1.75rem; }
+.sk-pages-04 .sk-page-policy-original :where(table,td,th) { width: auto; max-width: 100%; }
+.sk-pages-04 .sk-page-policy-original table { width: 100%; border-collapse: collapse; table-layout: fixed; margin: 1.5rem 0; }
+.sk-pages-04 .sk-page-policy-original :where(td,th) { padding: .8rem; border: 1px solid #d7cfc0; vertical-align: top; overflow-wrap: anywhere; font-size: .95rem; }
+.sk-page-policy-original tr:first-child { background: #e5dece; }
+.sk-page-policy-original tr:nth-child(even) { background: #f5f1e8; }
+.sk-page-policy-original :where(p,li) { overflow-wrap: anywhere; }
+.sk-page-review-note { background: #eee9df; color: #4c4539; padding: 1rem 1.25rem; border-radius: 4px; }
+/* Strongly scoped overrides of the older footer geometry. Native blocks stay editable. */
+.sk-site-footer.sk-footer-pages-04 { background: #24262c; color: #f5f1e8; border-top: 1px solid #53535a; padding: clamp(1.35rem,2.5vw,2rem) 0 0; margin-top: 0; }
+.sk-footer-pages-04 .sk-footer-wrap { width: min(calc(100% - (clamp(1.25rem, 4vw, 4.5rem) * 2)), 1480px); max-width: none !important; margin-inline: auto !important; }
+.sk-footer-pages-04 .sk-footer-brand { padding: 0 0 .9rem; border: 0; }
+.sk-footer-pages-04 .wp-block-site-logo { width: 220px; max-width: 100%; margin: 0; }
+.sk-footer-pages-04 .wp-block-site-logo img { filter: brightness(0) invert(1); }
+.sk-footer-pages-04 .sk-footer-grid { display: grid; grid-template-columns: .8fr 1.5fr 1.1fr; align-items: start; gap: 2rem; padding: .5rem 0 1.1rem; }
+.sk-footer-pages-04 .sk-footer-grid > * { min-width: 0; margin-block-start: 0; }
+.sk-footer-pages-04 h3 { font-family: inherit; font-weight: 500; letter-spacing: 0; text-transform: none; font-size: 1rem; color: #fff; margin: 0 0 .55rem; }
+.sk-footer-pages-04 .sk-footer-links p { margin: .15rem 0; font-size: .9rem; line-height: 1.5; }
+.sk-footer-pages-04 .sk-footer-links a { display: inline-flex; align-items: center; min-height: 36px; padding: .2rem 0; text-decoration: none; }
+.sk-footer-pages-04 .sk-footer-policies { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); column-gap: 1.25rem; align-items: start; }
+.sk-footer-pages-04 .sk-footer-policies h3 { grid-column: 1/-1; }
+.sk-footer-pages-04 .sk-footer-policies p { margin: 0; overflow-wrap: anywhere; }
+.sk-footer-pages-04 a:hover { color: #e0b481; text-decoration: underline; }
+.sk-footer-pages-04 a:focus-visible { outline-color: #e5ba86; }
+.sk-footer-pages-04 .sk-footer-contact { display: block; border: 0; padding: 0; }
+.sk-footer-pages-04 .sk-footer-contact p { font-size: .9rem; line-height: 1.6; overflow-wrap: anywhere; margin: .25rem 0; }
+.sk-footer-pages-04 .sk-footer-lower { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem 2rem; border-top: 1px solid #53535a; margin: 0; padding: .9rem 0; }
+.sk-footer-pages-04 .sk-footer-oem { max-width: 720px; min-width: 0; }
+.sk-footer-pages-04 .sk-footer-oem h3 { font-size: .94rem; margin: 0 0 .35rem; }
+.sk-footer-pages-04 .sk-footer-oem p { font-size: .88rem; line-height: 1.6; margin: .1rem 0; overflow-wrap: anywhere; }
+.sk-footer-pages-04 .sk-footer-social { margin: 0; gap: .65rem; flex-shrink: 0; }
+.sk-footer-pages-04 .sk-footer-social a { min-width: 44px; min-height: 44px; display: inline-flex; align-items: center; justify-content: center; }
+.sk-footer-pages-04 .sk-footer-bottom { width: 100%; border-top: 1px solid #53535a; gap: .6rem 1.25rem; margin: 0; padding: .65rem 0; font-size: .82rem; }
+.sk-footer-pages-04 .sk-footer-bottom p { margin: 0; }
+.sk-footer-pages-04 .sk-footer-bottom a { min-height: 40px; display: inline-flex; align-items: center; }
+.sk-footer-pages-04 .sk-language-switcher a { color: inherit; }
+/* Policy presentation is separate from policy wording. Held Coming Soon
+ * records keep their exact EN/ZH bodies; reviewed native headings can be
+ * added later through Pages, without editing this stylesheet or template. */
+.sk-policy-05 .sk-page-hero { display: block; min-height: 0; border-bottom: 1px solid #ded8cc; }
+.sk-policy-05 .sk-page-hero__copy { width: min(90%,960px); margin-inline: auto; padding: clamp(1.8rem,3.5vw,3.2rem) 0; }
+.sk-policy-05 .sk-page-hero__copy > * { max-width: 900px; }
+.sk-policy-05 .sk-page-hero h1 { font-size: clamp(2rem,4vw,3.5rem); overflow-wrap: anywhere; }
+.sk-policy-05 .sk-page-hero__image { display: none; }
+.sk-policy-05 .sk-page-section { width: min(90%,960px); }
+.sk-policy-05 .sk-policy-document { max-width: 76ch; margin-inline: auto; }
+.sk-policy-05 .sk-policy-document :where(h2,h3) { scroll-margin-block: 1.25rem; }
+.sk-policy-05 .sk-policy-document h2 { font-size: clamp(1.5rem,2.3vw,2rem); margin-top: 2rem; padding-top: 1rem; border-top: 1px solid #ded8cc; }
+.sk-policy-05 .sk-policy-document :where(p,li,a) { overflow-wrap: anywhere; }
+.sk-policy-05 .sk-policy-document :where(ul,ol) { padding-left: 1.4rem; }
+.sk-policy-05 .sk-policy-document li + li { margin-top: .6rem; }
+.sk-policy-05 .sk-policy-navigation { width: min(90%,960px); display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; margin: 0 auto 2rem; }
+.sk-policy-05 .sk-policy-navigation p { margin: 0; }
+.sk-policy-05 .sk-policy-navigation a { display: inline-flex; align-items: center; min-height: 44px; color: #764018; }
+@media (max-width: 1024px) {
+  .sk-page-hero { min-height: 370px; }
+  .sk-page-hero .sk-page-hero__image { min-height: 370px; }
+  .sk-page-grid--four { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .sk-footer-pages-04 .sk-footer-grid { gap: 1.5rem; }
+}
+@media (max-width: 767px) {
+  .sk-page-hero { grid-template-columns: 1fr; min-height: 0; }
+  .sk-page-hero__copy { padding: 2.15rem 5%; }
+  .sk-page-hero h1 { font-size: clamp(2.1rem,7.7vw,3rem); }
+  .sk-page-hero .sk-page-hero__image { min-height: 0; height: auto; }
+  .sk-page-hero__image img { aspect-ratio: 1.7; height: auto; }
+  .sk-page-grid,.sk-page-split { grid-template-columns: 1fr; gap: 1.5rem; }
+  .sk-page-grid--four { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .sk-page-card + .sk-page-card { border-left: 0; border-top: 1px solid #ddd6ca; padding: 1.2rem 0 0; }
+  .sk-page-location { border-left: 0; border-top: 1px solid #ddd6ca; padding: 1.5rem 0 0; }
+  .sk-pages-04 .sk-form > .sk-form-field--first_name,.sk-pages-04 .sk-form > .sk-form-field--last_name { grid-column: 1/-1; }
+  .sk-footer-pages-04 .sk-footer-grid { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1.5rem; }
+  .sk-footer-pages-04 .sk-footer-contact { grid-column: 1/-1; }
+  .sk-footer-pages-04 .sk-footer-policies { grid-template-columns: 1fr; }
+  .sk-footer-pages-04 .sk-footer-lower { align-items: flex-start; }
+  .sk-footer-pages-04 .sk-footer-links a { min-height: 44px; }
+  .sk-footer-pages-04 .sk-footer-bottom { padding: .65rem 0 calc(.65rem + env(safe-area-inset-bottom)); }
+}
+@media (max-width: 350px) {
+  .sk-page-grid--four,.sk-footer-pages-04 .sk-footer-grid { grid-template-columns: 1fr; }
+  .sk-pages-04 .sk-page-policy-original :where(td,th) { padding: .55rem; font-size: .86rem; }
+}
+@media (prefers-reduced-motion: reduce) { .sk-pages-04 * { scroll-behavior: auto; } }
+
+/* Pages-12: page-scoped presentation; header, compact footer and commerce
+ * geometry above are deliberately untouched. Text remains native page data. */
+.sk-pages12-marketing .sk-pages-04,
+.sk-pages12-policy .sk-pages-04 { background: #faf8f3; color: #292a26; }
+.sk-pages12-marketing .sk-page-hero { grid-template-columns: 1.05fr 1fr; min-height: 390px; border-bottom: 1px solid #ded8cc; }
+.sk-pages12-marketing .sk-page-hero__copy { padding: clamp(2rem,4.5vw,4.5rem) max(5%,calc((100vw - 1240px)/2)); padding-right: clamp(1.5rem,4vw,4rem); }
+.sk-pages12-marketing .sk-page-hero h1 { font-size: clamp(2.4rem,4.1vw,4.2rem); max-width: 13ch; }
+.sk-pages12-marketing .sk-page-hero .sk-page-hero__image { min-height: 390px; }
+.sk-pages12-marketing .sk-page-hero__image img { object-fit: cover; }
+.sk-pages12-marketing .sk-page-section { padding-block: clamp(2.25rem,4.5vw,4.5rem); }
+.sk-pages12-marketing .sk-page-section > p { max-width: 80ch; }
+.sk-pages12-marketing .sk-page-grid { gap: 1.25rem; }
+.sk-pages12-marketing .sk-page-card { border: 1px solid #ded8cc; background: #f2eee5; padding: clamp(1.1rem,2.2vw,2rem); border-radius: 6px; }
+.sk-pages12-marketing .sk-page-service { padding: 1rem; background: #fffdf9; border: 1px solid #ded8cc; border-radius: 6px; }
+.sk-pages12-marketing .sk-page-service .wp-block-image img { border-radius: 3px; aspect-ratio: 1.45; object-fit: contain; background: #f0ece4; }
+.sk-pages12-marketing .sk-page-service h3 { font-size: clamp(1.15rem,1.6vw,1.45rem); }
+.sk-pages12-marketing .sk-page-service p { font-size: .95rem; }
+.sk-pages12-marketing .sk-page-feature-image img { border-radius: 5px; object-fit: contain; background: #f0ece4; }
+.sk-pages12-marketing .sk-page-split { grid-template-columns: minmax(0,1.2fr) minmax(0,1fr); align-items: start; }
+.sk-pages12-marketing .sk-form-shell { background: #fffdf9; border: 1px solid #ddd5c6; border-radius: 6px; padding: clamp(1.15rem,2.5vw,2.25rem); }
+.sk-pages12-marketing .sk-form input,.sk-pages12-marketing .sk-form textarea,.sk-pages12-marketing .sk-form select { font-size: 1rem; }
+.sk-pages12-marketing .sk-form-schedule { border-left: 3px solid #92511e; padding: .8rem 1rem; background: #f1eadf; font-size: .9rem; }
+.sk-pages12-marketing .sk-form [type=submit][disabled] { opacity: .7; cursor: wait; }
+.sk-pages12-marketing .sk-page-location { border: 0; padding: 0; }
+.sk-pages12-marketing .sk-page-map { border-radius: 5px; height: 300px; }
+.sk-pages12-marketing .sk-page-faq { max-width: 1040px; margin-inline: auto !important; }
+.sk-pages12-marketing .sk-page-faq__group { margin-top: 2rem; }
+.sk-pages12-marketing .sk-page-faq details { background: #fffdf9; }
+.sk-pages12-marketing .sk-page-faq details[open] { border-color: #b89a73; }
+.sk-pages12-marketing .sk-page-faq summary { padding: 1rem 1.25rem; }
+.sk-pages12-marketing .sk-page-category-list { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: .5rem 2rem; padding-inline-start: 1.2rem; }
+.sk-pages12-marketing .sk-page-actions { display: flex; flex-wrap: wrap; gap: .75rem 1.25rem; align-items: center; }
+.sk-pages12-marketing .sk-page-actions a { min-height: 44px; display: inline-flex; align-items: center; }
+/* An inline calendar avoids an overlay, hidden controls and utility-dock
+ * interception. The native date input remains the no-JavaScript fallback. */
+.sk-pages12-marketing .sk-date-picker { grid-column: 1/-1; min-width: 0; }
+.sk-date-picker > button { min-height: 44px; background: #fff; border: 1px solid #bfb5a4; border-radius: 4px; padding: .65rem 1rem; color: #764018; font: inherit; }
+.sk-date-calendar { max-width: 360px; border: 1px solid #cfc5b5; border-radius: 5px; padding: .65rem; margin-top: .65rem; background: #fffdf9; }
+.sk-date-calendar[hidden] { display: none; }
+.sk-date-calendar__header { display: flex; align-items: center; justify-content: space-between; gap: .25rem; }
+.sk-date-calendar button { border: 0; background: transparent; color: #292a26; min-height: 44px; min-width: 0; padding: .2rem; font: inherit; border-radius: 3px; }
+.sk-date-calendar__header button { min-width: 44px; }
+.sk-date-calendar__grid { display: grid; grid-template-columns: repeat(7,minmax(0,1fr)); text-align: center; }
+.sk-date-calendar__grid > span { font-size: .72rem; padding: .5rem 0; }
+.sk-date-calendar button:disabled { color: #999; background: #f3f1ec; cursor: not-allowed; }
+.sk-date-calendar button[aria-pressed=true] { background: #92511e; color: #fff; }
+.sk-date-calendar button:not(:disabled):hover { background: #eee5d7; color: #292a26; }
+.sk-pages12-policy .sk-pages-04 > .wp-block-post-content { width: min(90%,1240px); margin: 0 auto; padding-bottom: 3rem; }
+.sk-pages12-policy .sk-page-hero,.sk-pages12-policy .sk-policy12-heading { display: block; background: transparent; min-height: 0; padding: clamp(2rem,4.5vw,4rem) 0; border-bottom: 1px solid #dcd3c3; margin: 0 0 2rem !important; }
+.sk-pages12-policy .sk-page-hero__copy { padding: 0; width: 100%; margin: 0; }
+.sk-pages12-policy .sk-page-hero__copy > * { max-width: 950px; }
+.sk-pages12-policy .sk-page-hero h1,.sk-pages12-policy .sk-policy12-heading h1 { font-size: clamp(2rem,3.8vw,3.6rem); line-height: 1.12; margin: 0; max-width: 26ch; overflow-wrap: anywhere; }
+.sk-pages12-policy .sk-page-hero__image { display: none; }
+.sk-policy12-layout { display: grid; grid-template-columns: 220px minmax(0,1fr); gap: clamp(2rem,5vw,5rem); align-items: start; }
+.sk-policy12-content { min-width: 0; max-width: 82ch; }
+.sk-policy12-layout--text { display: block; max-width: 82ch; margin-inline: auto; }
+.sk-policy12-content .sk-page-section { width: 100%; padding: 0; max-width: none; }
+.sk-policy12-content :where(p,li,a,td,th) { overflow-wrap: anywhere; }
+.sk-policy12-content :where(p,li) { font-size: 1rem; line-height: 1.8; }
+.sk-policy12-content :where(ul,ol) { padding-inline-start: 1.4rem; }
+.sk-policy12-content li + li { margin-top: .65rem; }
+.sk-policy12-content :where(h2,h3,h4,h5,h6) { scroll-margin-top: 6rem; margin-top: 2rem; }
+.sk-policy12-content h2 { font-size: clamp(1.4rem,2.2vw,2rem); padding-top: 1.25rem; border-top: 1px solid #ddd5c6; }
+.sk-policy12-content :where(a,a span) { color: #85501f !important; text-decoration: underline; text-underline-offset: .2em; }
+.sk-policy12-toc { position: sticky; top: 2rem; font-size: .9rem; border: 1px solid #ddd5c6; border-radius: 5px; background: #f1ece2; padding: .85rem; max-height: 65vh; overflow-y: auto; }
+.sk-policy12-toc summary { font-weight: 600; min-height: 44px; display: list-item; align-content: center; cursor: pointer; }
+.sk-policy12-toc nav { display: grid; gap: .15rem; }
+.sk-policy12-toc a { display: block; padding: .6rem .4rem; line-height: 1.4; color: #54493d; text-decoration: none; overflow-wrap: anywhere; }
+.sk-policy12-toc a:hover { color: #92511e; text-decoration: underline; }
+.sk-policy12-table { max-width: 100%; overflow-x: auto; margin-block: 1.5rem; }
+.sk-policy12-table table { width: 100%; border-collapse: collapse; table-layout: fixed; }
+.sk-policy12-table :where(td,th) { padding: .75rem; border: 1px solid #d5cbb8; vertical-align: top; min-width: 0; }
+.sk-policy12-table tr:first-child { background: #e9e1d2; }
+.sk-policy12-table tr:nth-child(even) { background: #f3efe6; }
+@media (max-width: 767px) {
+  .sk-pages12-marketing .sk-page-hero { grid-template-columns: 1fr; min-height: 0; }
+  .sk-pages12-marketing .sk-page-hero__copy { padding: 2rem 5%; }
+  .sk-pages12-marketing .sk-page-hero h1 { max-width: 20ch; font-size: clamp(2.1rem,7.7vw,3rem); }
+  .sk-pages12-marketing .sk-page-hero .sk-page-hero__image { min-height: 0; height: auto; }
+  .sk-pages12-marketing .sk-page-hero__image img { height: auto; aspect-ratio: 1.6; }
+  .sk-pages12-marketing .sk-page-split { grid-template-columns: 1fr; }
+  .sk-policy12-layout { grid-template-columns: 1fr; gap: 1.5rem; }
+  .sk-policy12-toc { position: static; max-height: none; }
+  .sk-policy12-toc nav { max-height: 45vh; overflow-y: auto; }
+  .sk-policy12-content :where(p,li) { line-height: 1.7; }
+  .sk-policy12-table :where(td,th) { font-size: .9rem; padding: .55rem; }
+}
+@media (max-width: 430px) {
+  .sk-pages12-marketing .sk-page-category-list { grid-template-columns: 1fr; }
+  .sk-pages12-marketing .sk-page-grid--four { grid-template-columns: 1fr; }
+}
+
+/* SKCOM-CONTACT-01 | Contact Us (#2395) contact-details card alignment.
+ * Page-only CSS. Preserve WordPress blocks, links, icons, and enquiry markup.
+ * WordPress flow/block-gap rules must not push the second/third cards lower.
+ */
+body.page-id-2395.sk-pages12-marketing .sk-pages-04 .sk-page-grid:has(> .sk-page-card) {
+  display: grid;
+  align-items: stretch;
+  grid-auto-rows: 1fr;
+  gap: clamp(1rem, 1.7vw, 1.5rem);
+}
+body.page-id-2395.sk-pages12-marketing .sk-pages-04 .sk-page-grid > .sk-page-card {
+  display: flex;
+  flex-direction: column;
+  align-self: stretch;
+  margin-block-start: 0 !important;
+  min-width: 0;
+  min-height: 0;
+  height: 100%;
+  margin: 0 !important;
+  padding: clamp(1.35rem, 2.35vw, 2.25rem);
+  border: 1px solid #ddd5c7;
+  border-top: 3px solid #c5a56a;
+  border-radius: 5px;
+  background: #f7f4ec;
+  box-shadow: 0 10px 24px rgb(27 29 28 / 4%);
+}
+body.page-id-2395.sk-pages12-marketing .sk-pages-04 .sk-page-grid > .sk-page-card + .sk-page-card {
+  padding-left: clamp(1.35rem, 2.35vw, 2.25rem);
+  border-left: 1px solid #ddd5c7;
+}
+body.page-id-2395.sk-pages12-marketing .sk-pages-04 .sk-page-grid > .sk-page-card > :first-child {
+  margin-block-start: 0 !important;
+}
+body.page-id-2395.sk-pages12-marketing .sk-pages-04 .sk-page-grid > .sk-page-card > :last-child {
+  margin-block-end: 0 !important;
+}
+body.page-id-2395.sk-pages12-marketing .sk-pages-04 .sk-page-grid > .sk-page-card :where(h2, h3) {
+  margin-block-start: 0;
+  margin-block-end: clamp(.85rem, 1.5vw, 1.3rem);
+  line-height: 1.2;
+}
+body.page-id-2395.sk-pages12-marketing .sk-pages-04 .sk-page-grid > .sk-page-card :where(a, p) {
+  overflow-wrap: anywhere;
+}
+body.page-id-2395.sk-pages12-marketing .sk-pages-04 .sk-page-grid > .sk-page-card .wp-block-buttons {
+  margin-block-start: auto !important;
+  padding-block-start: 1.25rem;
+}
+body.page-id-2395.sk-pages12-marketing .sk-pages-04 .sk-page-grid > .sk-page-card .wp-block-button__link {
+  border-color: #c5a56a;
+  background: #c5a56a;
+  color: #1b1d1c;
+}
+body.page-id-2395.sk-pages12-marketing .sk-pages-04 .sk-page-grid > .sk-page-card .wp-block-button__link:is(:hover, :focus-visible) {
+  border-color: #dec492;
+  background: #dec492;
+  color: #1b1d1c;
+}
+@media (max-width: 900px) {
+  body.page-id-2395.sk-pages12-marketing .sk-pages-04 .sk-page-grid:has(> .sk-page-card) {
+    grid-template-columns: minmax(0, 1fr);
+    grid-auto-rows: auto;
+    gap: 1rem;
+  }
+  body.page-id-2395.sk-pages12-marketing .sk-pages-04 .sk-page-grid > .sk-page-card {
+    min-height: 0;
+    height: auto;
+  }
+}
+
+
+/* SKCOM-CART-01: keep WooCommerce's mobile line-item grid inside narrow viewports. */
+@media (max-width: 360px) {
+  .wc-block-cart table.wc-block-cart-items {
+    width: 100%;
+    max-width: 100%;
+    table-layout: fixed;
+  }
+
+  .wc-block-cart table.wc-block-cart-items .wc-block-cart-items__row {
+    grid-template-columns: 56px minmax(0, 1fr);
+    column-gap: 10px;
+  }
+
+  .wc-block-cart table.wc-block-cart-items .wc-block-cart-items__row .wc-block-cart-item__image {
+    width: 56px;
+    padding: 0;
+  }
+
+  .wc-block-cart table.wc-block-cart-items .wc-block-cart-items__row .wc-block-cart-item__image img {
+    display: block;
+    width: 56px;
+    height: 56px;
+    object-fit: cover;
+  }
+
+  .wc-block-cart table.wc-block-cart-items .wc-block-cart-items__row .wc-block-cart-item__product,
+  .wc-block-cart table.wc-block-cart-items .wc-block-cart-items__row .wc-block-cart-item__wrap {
+    min-width: 0;
+  }
+
+  .wc-block-cart table.wc-block-cart-items .wc-block-cart-items__row .wc-block-cart-item__product .wc-block-components-product-name {
+    overflow-wrap: anywhere;
+  }
+}
+
+
+/* Keep the empty-cart product rail inside the page width on narrow screens. */
+@media (max-width: 1024px) {
+  .wp-block-woocommerce-cart .wc-block-grid__products {
+    margin-inline: 0;
+  }
+}
+
+
+/* SKCOM-CONTACT-03: monochrome presentation for Contact Us (#2395) only.
+ * Keep CONTACT-01 geometry, native page content and enquiry behaviour intact.
+ * The scope excludes the shared header, footer and floating utility controls. */
+body.page-id-2395 .sk-pages-04 {
+  --sk-contact-charcoal: #1B1D1C;
+  --sk-contact-graphite: #303330;
+  --sk-contact-slate: #555A57;
+  --sk-contact-soft: #E8E9E6;
+  --sk-contact-offwhite: #F5F5F2;
+  --sk-contact-white: #FFFFFF;
+  --sk-page-bronze: var(--sk-contact-graphite);
+  --sk-page-soft: var(--sk-contact-soft);
+  --sk-ink: var(--sk-contact-charcoal);
+  --sk-inverse: var(--sk-contact-offwhite);
+  --sk-orange: var(--sk-contact-slate);
+  --sk-orange-ink: var(--sk-contact-graphite);
+  --sk-orange-soft: var(--sk-contact-soft);
+  --sk-muted-strong: var(--sk-contact-slate);
+  background: var(--sk-contact-offwhite);
+  color: var(--sk-contact-charcoal);
+}
+body.page-id-2395 .sk-pages-04 :where(h1, h2, h3, label) { color: var(--sk-contact-charcoal); }
+body.page-id-2395 .sk-pages-04 :where(p, li) { color: var(--sk-contact-slate); }
+body.page-id-2395 .sk-pages-04 a { color: var(--sk-contact-graphite); }
+body.page-id-2395 .sk-pages-04 a:is(:hover, :active) { color: var(--sk-contact-charcoal); }
+body.page-id-2395 .sk-pages-04 :where(a, button, input, select, textarea, summary):focus-visible {
+  outline: 3px solid var(--sk-contact-slate);
+  outline-offset: 3px;
+}
+body.page-id-2395 .sk-pages-04 .sk-page-hero {
+  background: var(--sk-contact-charcoal);
+  color: var(--sk-contact-offwhite);
+  border-color: var(--sk-contact-graphite);
+}
+body.page-id-2395 .sk-pages-04 .sk-page-hero :where(h1, p, a) { color: var(--sk-contact-offwhite); }
+body.page-id-2395 .sk-pages-04 .sk-page-hero :focus-visible { outline-color: var(--sk-contact-offwhite); }
+body.page-id-2395 .sk-pages-04 .sk-page-section + .sk-page-section { border-color: var(--sk-contact-soft); }
+body.page-id-2395.sk-pages12-marketing .sk-pages-04 .sk-page-grid > .sk-page-card {
+  background: var(--sk-contact-white);
+  border-color: var(--sk-contact-soft);
+  border-top-color: var(--sk-contact-slate);
+}
+body.page-id-2395.sk-pages12-marketing .sk-pages-04 .sk-page-grid > .sk-page-card + .sk-page-card {
+  border-left-color: var(--sk-contact-soft);
+}
+body.page-id-2395 .sk-pages-04 .sk-page-feature-image img { background: var(--sk-contact-soft); }
+body.page-id-2395 .sk-pages-04 .sk-form-shell {
+  background: var(--sk-contact-white);
+  border-color: var(--sk-contact-soft);
+}
+body.page-id-2395 .sk-pages-04 :is(.sk-page-action a, .sk-page-directions a, .wp-block-button__link, .sk-form button[type=submit]),
+body.page-id-2395.sk-pages12-marketing .sk-pages-04 .sk-page-grid > .sk-page-card .wp-block-button__link {
+  background: var(--sk-contact-charcoal);
+  border-color: var(--sk-contact-charcoal);
+  color: var(--sk-contact-offwhite);
+}
+body.page-id-2395 .sk-pages-04 :is(.sk-page-action a, .sk-page-directions a, .wp-block-button__link, .sk-form button[type=submit]):is(:hover, :focus-visible, :active),
+body.page-id-2395.sk-pages12-marketing .sk-pages-04 .sk-page-grid > .sk-page-card .wp-block-button__link:is(:hover, :focus-visible, :active) {
+  background: var(--sk-contact-graphite);
+  border-color: var(--sk-contact-graphite);
+  color: var(--sk-contact-offwhite);
+}
+body.page-id-2395 .sk-pages-04 .sk-form :where(input:not([type=hidden]):not([type=checkbox]), select, textarea) {
+  background: var(--sk-contact-white);
+  border-color: var(--sk-contact-slate);
+  color: var(--sk-contact-charcoal);
+}
+body.page-id-2395 .sk-pages-04 .sk-form :where(input, textarea)::placeholder {
+  color: var(--sk-contact-slate);
+  opacity: 1;
+}
+body.page-id-2395 .sk-pages-04 .sk-form :where(input, select, textarea):focus {
+  border-color: var(--sk-contact-charcoal);
+  box-shadow: none;
+}
+body.page-id-2395 .sk-pages-04 .sk-form :where(input, select, textarea):is([aria-invalid=true], :user-invalid) {
+  border-color: var(--sk-contact-charcoal);
+  box-shadow: 0 0 0 1px var(--sk-contact-charcoal);
+}
+body.page-id-2395 .sk-pages-04 .sk-form .sk-form-consent { color: var(--sk-contact-slate); }
+body.page-id-2395 .sk-pages-04 .sk-form-consent input { accent-color: var(--sk-contact-charcoal); }
+body.page-id-2395 .sk-pages-04 .sk-form-notice {
+  background: var(--sk-contact-soft);
+  border-color: var(--sk-contact-charcoal);
+  color: var(--sk-contact-charcoal);
+}
+body.page-id-2395 .sk-pages-04 .sk-form-notice--error {
+  background: var(--sk-contact-offwhite);
+  border-color: var(--sk-contact-slate);
+  color: var(--sk-contact-charcoal);
+}
+
+/* SKCOM-SHOP-02: Shop archive presentation only. Categories share the catalog
+ * classes, so retain both the native Shop body guard and category exclusion. */
+body.woocommerce-shop main.sk-catalog-shop:not(.sk-catalog-category) {
+  --sk-shop-charcoal: #1B1D1C;
+  --sk-shop-graphite: #303330;
+  --sk-shop-slate: #555A57;
+  --sk-shop-soft: #E8E9E6;
+  --sk-shop-offwhite: #F5F5F2;
+  --sk-shop-white: #FFFFFF;
+  --sk-ink: var(--sk-shop-charcoal);
+  --sk-dark: var(--sk-shop-charcoal);
+  --sk-muted-strong: var(--sk-shop-slate);
+  --sk-muted: var(--sk-shop-slate);
+  --sk-line: var(--sk-shop-soft);
+  --sk-inverse: var(--sk-shop-offwhite);
+  --sk-orange: var(--sk-shop-slate);
+  --sk-orange-dark: var(--sk-shop-charcoal);
+  --sk-orange-ink: var(--sk-shop-graphite);
+  --sk-orange-soft: var(--sk-shop-soft);
+  background: var(--sk-shop-offwhite);
+  color: var(--sk-shop-charcoal);
+}
+body.woocommerce-shop main.sk-catalog-shop:not(.sk-catalog-category) .sk-shop-intro-band {
+  background: var(--sk-shop-charcoal);
+  color: var(--sk-shop-offwhite);
+}
+body.woocommerce-shop main.sk-catalog-shop:not(.sk-catalog-category) .sk-shop-intro-band :is(h1, p, a, .woocommerce-breadcrumb) {
+  color: var(--sk-shop-offwhite);
+}
+body.woocommerce-shop main.sk-catalog-shop:not(.sk-catalog-category) .sk-catalog-categories a {
+  background: var(--sk-shop-white);
+  border-color: var(--sk-shop-slate);
+  color: var(--sk-shop-graphite);
+}
+body.woocommerce-shop main.sk-catalog-shop:not(.sk-catalog-category) .sk-catalog-categories a:is(:hover, [aria-current]) {
+  background: var(--sk-shop-soft);
+  border-color: var(--sk-shop-charcoal);
+  color: var(--sk-shop-charcoal);
+}
+body.woocommerce-shop main.sk-catalog-shop:not(.sk-catalog-category) .sk-catalog-categories ul {
+  scrollbar-color: var(--sk-shop-slate) transparent;
+}
+body.woocommerce-shop main.sk-catalog-shop:not(.sk-catalog-category) :is(.sk-filter-disclosure__summary, .sk-filter-panel, .woocommerce-ordering select, input:not([type=hidden])) {
+  background-color: var(--sk-shop-white);
+  border-color: var(--sk-shop-slate);
+  color: var(--sk-shop-charcoal);
+}
+body.woocommerce-shop main.sk-catalog-shop:not(.sk-catalog-category) :is(.sk-catalog-empty, .wc-block-components-product-image) {
+  background: var(--sk-shop-soft);
+}
+body.woocommerce-shop main.sk-catalog-shop:not(.sk-catalog-category) :is(.wc-block-components-product-button__button, .sk-price-filter__actions button, .wc-block-product-search__button, .sk-catalog-empty .wp-block-button__link) {
+  background: var(--sk-shop-charcoal);
+  border: 1px solid var(--sk-shop-charcoal);
+  color: var(--sk-shop-offwhite);
+  padding: .6rem .85rem;
+  border-radius: var(--sk-radius);
+  text-decoration: none;
+}
+body.woocommerce-shop main.sk-catalog-shop:not(.sk-catalog-category) .wc-block-components-product-button__button {
+  width: 100%;
+  justify-content: center;
+}
+body.woocommerce-shop main.sk-catalog-shop:not(.sk-catalog-category) :is(.wc-block-components-product-button__button, .sk-price-filter__actions button, .wc-block-product-search__button, .sk-catalog-empty .wp-block-button__link):is(:hover, :focus-visible, :active) {
+  background: var(--sk-shop-graphite);
+  border-color: var(--sk-shop-graphite);
+  color: var(--sk-shop-offwhite);
+}
+body.woocommerce-shop main.sk-catalog-shop:not(.sk-catalog-category) .wc-block-components-product-button__button::after { color: currentColor; }
+body.woocommerce-shop main.sk-catalog-shop:not(.sk-catalog-category) :is(.wc-block-components-product-price, .stock) { color: var(--sk-shop-charcoal); }
+body.woocommerce-shop main.sk-catalog-shop:not(.sk-catalog-category) :is(.onsale, .wc-block-components-product-sale-badge) {
+  background: var(--sk-shop-charcoal);
+  border-color: var(--sk-shop-charcoal);
+  color: var(--sk-shop-offwhite);
+}
+body.woocommerce-shop main.sk-catalog-shop:not(.sk-catalog-category) .wp-block-query-pagination a { color: var(--sk-shop-graphite); }
+body.woocommerce-shop main.sk-catalog-shop:not(.sk-catalog-category) .wp-block-query-pagination a:hover {
+  background: var(--sk-shop-soft);
+  border-color: var(--sk-shop-slate);
+  color: var(--sk-shop-charcoal);
+}
+body.woocommerce-shop main.sk-catalog-shop:not(.sk-catalog-category) :is(a, button, input, select, summary):focus-visible,
+body.woocommerce-shop main.sk-catalog-shop:not(.sk-catalog-category) .wp-block-post-title:focus-within {
+  outline: 3px solid var(--sk-shop-slate);
+  outline-offset: 3px;
+}
+body.woocommerce-shop main.sk-catalog-shop:not(.sk-catalog-category) .wp-block-post-title a:focus-visible { outline: none; }
+body.woocommerce-shop main.sk-catalog-shop:not(.sk-catalog-category) .sk-shop-intro-band :focus-visible { outline-color: var(--sk-shop-offwhite); }
